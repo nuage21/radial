@@ -13,12 +13,12 @@ main{max-width:720px;margin:0 auto;padding:48px 24px 96px}
 .breadcrumb a{color:#9b9b9b;text-decoration:none}
 .breadcrumb a:hover{background:#2c2c2c;border-radius:4px}
 h1.page-title{font-size:40px;font-weight:700;line-height:1.2;margin:0 0 28px;word-break:keep-all;overflow-wrap:anywhere}
-h1{font-size:28px;margin:32px 0 10px} h2{font-size:23px;margin:28px 0 8px} h3{font-size:19px;margin:22px 0 6px} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
+h1{font-size:26px;margin:40px 0 12px;padding:10px 14px;background:#252525;border-left:5px solid #2eaadc;border-radius:8px} h2{font-size:22px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid #333} h3{font-size:18px;margin:24px 0 6px;color:#fff} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
 h2.h-blue{color:#529cca;margin-bottom:2px} h2.h-gray_bg{background:#2c2c2c;padding:6px 12px;border-radius:6px}
 p{margin:6px 0} ul,ol{margin:6px 0;padding-left:26px} li{margin:3px 0}
 hr{border:none;height:14px;margin:4px 0}
 a{color:#d4d4d4}
-.callout{display:flex;gap:10px;background:#252525;border-radius:8px;padding:14px 16px;margin:36px 0 10px}
+.callout{display:flex;gap:10px;background:#252525;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:14px 0 10px}
 h1.page-title + .callout{margin-top:10px}
 .callout.ev-card{margin:6px 0}
 .callout.blue_bg{background:#1c2b3a}.callout.orange_bg{background:#36291f}
@@ -54,6 +54,31 @@ details.toggle>summary{cursor:pointer}
 .copy-btn:active{opacity:.85}
 .copy-done{margin-left:12px;color:#4dab9a;font-weight:600}
 .copy-text{max-height:420px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+
+.toc{background:#202020;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:0 0 8px}
+.toc-title{margin:0 0 8px;font-weight:700;color:#fff}
+.toc-links{display:flex;flex-wrap:wrap;gap:8px}
+.toc-links a{background:#2c2c2c;border:1px solid #3a3a3a;border-radius:999px;padding:5px 12px;text-decoration:none;font-size:14px;line-height:1.4}
+.def-card{background:#222;border:1px solid #333;border-left:5px solid #2eaadc;border-radius:12px;padding:14px 16px;margin:10px 0}
+.def-term{margin:0 0 6px;font-size:20px;color:#fff}
+.def-card p{margin:4px 0;color:#e6e6e6}
+.faq-card{background:#222;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:10px 0}
+.faq-q{margin:0 0 6px;color:#fff}.faq-a{margin:0}
+ol.steps{list-style:none;counter-reset:step;padding-left:0}
+ol.steps>li{counter-increment:step;position:relative;background:#222;border:1px solid #333;border-radius:12px;padding:12px 14px 12px 52px;margin:10px 0}
+ol.steps>li::before{content:counter(step);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:#2eaadc;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+ul.plain-list>li{margin:7px 0}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.dot-blue{background:#529cca}.dot-yellow{background:#e8c547}.dot-red{background:#e05d5d}
+.step-fig{margin:0;counter-increment:figstep}
+main{counter-reset:figstep}
+.step-fig{position:relative}
+.step-fig::before{content:"手順 " counter(figstep);display:inline-block;background:#2eaadc;color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:3px 12px;margin:18px 0 2px}
+.bookmark{border-radius:12px;background:#202020;padding:16px}
+.page-link{background:#202020;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:8px 0}
+td:first-child{color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#1e1e1e}
+img.page-img{border:1px solid #333}
 @media(max-width:600px){table{font-size:14px}td{padding:8px}main{padding:32px 18px 72px}.breadcrumb{margin:-8px -18px 24px;padding:12px 18px}h1.page-title{font-size:28px}}
 </style>
 </head>
@@ -61,33 +86,34 @@ details.toggle>summary{cursor:pointer}
 <main>
 
 <h1 class="page-title">三井住友銀行Oliveについて</h1>
-<div class="callout gray_bg"><div class="callout-body"><h2>1. お金の管理をスマホに集約</h2></div></div>
+<nav class="toc" aria-label="目次"><p class="toc-title">目次</p><div class="toc-links"><a href="#sec-1">1. お金の管理をスマホに集約</a><a href="#sec-2">2. 圧倒的な利便性</a><a href="#sec-3">3. お得なポイントエコシステム</a><a href="#sec-4">4. ランク別プラン比較</a><a href="#sec-5">5. キャンペーン情報</a></div></nav>
+<div class="callout gray_bg"><div class="callout-body"><h2 id="sec-1">1. お金の管理をスマホに集約</h2></div></div>
 <p>Oliveは、銀行口座、カード決済、証券、保険を一元管理できる「モバイル総合金融サービス」です。</p>
-<ul>
+<ul class="plain-list">
 <li><b>オールインワン決済：</b> 1枚のカードでキャッシュカード、クレジットカード、デビットカード、ポイント払いの機能を搭載。</li>
 <li><b>フレキシブルペイ：</b> アプリ上のスイッチ一つで、支払いモードを瞬時に切り替え可能。</li>
 <li><b>シームレスなUI：</b> 三井住友銀行アプリ一つで、残高確認から投資状況のチェックまで完結。</li>
 </ul>
-<div class="callout gray_bg"><div class="callout-body"><h2>2. 圧倒的な利便性</h2></div></div>
+<div class="callout gray_bg"><div class="callout-body"><h2 id="sec-2">2. 圧倒的な利便性</h2></div></div>
 <p>日常の「ちょっとした手間とコスト」をゼロにします。</p>
 <p>💸 ことら送金（最強の送金ツール）</p>
-<ul>
+<ul class="plain-list">
 <li><b>手数料：</b> 1回10万円以下の個人間送金なら<b>いつでも無料</b>（他行あて含む）。</li>
 <li><b>利便性：</b> 口座番号を知らなくても、<b>携帯電話番号やメールアドレス</b>だけで送金可能。</li>
 <li><b>シーン：</b> 飲み会の割り勘、家族への仕送りに最適。（法人への送金は対象外）</li>
 </ul>
 <p>🏧 基本の手数料優遇</p>
-<ul>
+<ul class="plain-list">
 <li><b>振込手数料：</b> 他行あて振込が月3回まで無料。</li>
 <li><b>ATM手数料：</b> SMBC本支店ATMの24時間利用手数料が無料。</li>
 </ul>
-<div class="callout gray_bg"><div class="callout-body"><h2>3. お得なポイントエコシステム</h2></div></div>
+<div class="callout gray_bg"><div class="callout-body"><h2 id="sec-3">3. お得なポイントエコシステム</h2></div></div>
 <p>日々の生活を「Vポイント」で豊かにします。</p>
-<ul>
+<ul class="plain-list">
 <li><b>最大20%還元：</b> 対象のコンビニ・飲食店でスマホタッチ決済を利用すると、ポイント還元率が大幅アップ。</li>
 <li><b>Vポイント統合：</b> Tポイントと統合され、日本最大級の加盟店で「貯まる・使える」を実現。</li>
 </ul>
-<div class="callout gray_bg"><div class="callout-body"><h2>4. ランク別プラン比較</h2></div></div>
+<div class="callout gray_bg"><div class="callout-body"><h2 id="sec-4">4. ランク別プラン比較</h2></div></div>
 <p>利用スタイルに合わせて選択可能です。</p>
 <div class="table-wrap"><table>
 <tr>
@@ -121,14 +147,14 @@ details.toggle>summary{cursor:pointer}
 <td>決済額が多い・富裕層</td>
 </tr>
 </table></div>
-<ul>
+<ul class="plain-list">
 <li>※1：年間100万円利用で翌年以降<b>永年無料</b></li>
 <li>※2：年間100万円利用時</li>
 </ul>
-<div class="callout gray_bg"><div class="callout-body"><h2>5. キャンペーン情報</h2></div></div>
+<div class="callout gray_bg"><div class="callout-body"><h2 id="sec-5">5. キャンペーン情報</h2></div></div>
 <p>今始めるのが最もお得なタイミングです。</p>
 <blockquote><p>💡 紹介キャンペーン</p>
-<ul>
+<ul class="plain-list">
 <li><b>特典：</b> 紹介コード経由エントリーで、紹介者・被紹介者双方に<b>1,000円相当のVポイント</b></li>
 <li><b>条件：</b> 紹介コード入力 ＋ Olive開設 ＋ <b><span class="c-orange">翌月末時点で残高1万円以上</span></b></li>
 </ul></blockquote>
@@ -137,7 +163,7 @@ details.toggle>summary{cursor:pointer}
 <div class="callout gray_bg"><span class="callout-icon">💡</span><div class="callout-body"><p>紹介コード</p></div></div>
 <div class="copy-box"><button class="copy-btn" type="button" onclick="copyPre(this)">📋 コピーする</button><span class="copy-done" role="status"></span><pre class="copy-text"><code>FF28039-0234437</code></pre></div>
 <hr>
-<ul>
+<ul class="plain-list">
 <li><a href="https://www.smbc.co.jp/kojin/olive/index.html" target="_blank" rel="noopener">【公式】Olive｜ 使えば使うほどお得な金融サービス：三井住友銀行</a></li>
 <li><a href="https://www.cotra.ne.jp/p2pservice/" target="_blank" rel="noopener">ことら</a></li>
 </ul>

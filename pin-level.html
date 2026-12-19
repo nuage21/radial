@@ -13,12 +13,12 @@ main{max-width:720px;margin:0 auto;padding:48px 24px 96px}
 .breadcrumb a{color:#9b9b9b;text-decoration:none}
 .breadcrumb a:hover{background:#2c2c2c;border-radius:4px}
 h1.page-title{font-size:40px;font-weight:700;line-height:1.2;margin:0 0 28px;word-break:keep-all;overflow-wrap:anywhere}
-h1{font-size:28px;margin:32px 0 10px} h2{font-size:23px;margin:28px 0 8px} h3{font-size:19px;margin:22px 0 6px} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
+h1{font-size:26px;margin:40px 0 12px;padding:10px 14px;background:#252525;border-left:5px solid #2eaadc;border-radius:8px} h2{font-size:22px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid #333} h3{font-size:18px;margin:24px 0 6px;color:#fff} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
 h2.h-blue{color:#529cca;margin-bottom:2px} h2.h-gray_bg{background:#2c2c2c;padding:6px 12px;border-radius:6px}
 p{margin:6px 0} ul,ol{margin:6px 0;padding-left:26px} li{margin:3px 0}
 hr{border:none;height:14px;margin:4px 0}
 a{color:#d4d4d4}
-.callout{display:flex;gap:10px;background:#252525;border-radius:8px;padding:14px 16px;margin:36px 0 10px}
+.callout{display:flex;gap:10px;background:#252525;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:14px 0 10px}
 h1.page-title + .callout{margin-top:10px}
 .callout.ev-card{margin:6px 0}
 .callout.blue_bg{background:#1c2b3a}.callout.orange_bg{background:#36291f}
@@ -54,6 +54,31 @@ details.toggle>summary{cursor:pointer}
 .copy-btn:active{opacity:.85}
 .copy-done{margin-left:12px;color:#4dab9a;font-weight:600}
 .copy-text{max-height:420px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+
+.toc{background:#202020;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:0 0 8px}
+.toc-title{margin:0 0 8px;font-weight:700;color:#fff}
+.toc-links{display:flex;flex-wrap:wrap;gap:8px}
+.toc-links a{background:#2c2c2c;border:1px solid #3a3a3a;border-radius:999px;padding:5px 12px;text-decoration:none;font-size:14px;line-height:1.4}
+.def-card{background:#222;border:1px solid #333;border-left:5px solid #2eaadc;border-radius:12px;padding:14px 16px;margin:10px 0}
+.def-term{margin:0 0 6px;font-size:20px;color:#fff}
+.def-card p{margin:4px 0;color:#e6e6e6}
+.faq-card{background:#222;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:10px 0}
+.faq-q{margin:0 0 6px;color:#fff}.faq-a{margin:0}
+ol.steps{list-style:none;counter-reset:step;padding-left:0}
+ol.steps>li{counter-increment:step;position:relative;background:#222;border:1px solid #333;border-radius:12px;padding:12px 14px 12px 52px;margin:10px 0}
+ol.steps>li::before{content:counter(step);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:#2eaadc;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+ul.plain-list>li{margin:7px 0}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.dot-blue{background:#529cca}.dot-yellow{background:#e8c547}.dot-red{background:#e05d5d}
+.step-fig{margin:0;counter-increment:figstep}
+main{counter-reset:figstep}
+.step-fig{position:relative}
+.step-fig::before{content:"手順 " counter(figstep);display:inline-block;background:#2eaadc;color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:3px 12px;margin:18px 0 2px}
+.bookmark{border-radius:12px;background:#202020;padding:16px}
+.page-link{background:#202020;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:8px 0}
+td:first-child{color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#1e1e1e}
+img.page-img{border:1px solid #333}
 @media(max-width:600px){table{font-size:14px}td{padding:8px}main{padding:32px 18px 72px}.breadcrumb{margin:-8px -18px 24px;padding:12px 18px}h1.page-title{font-size:28px}}
 </style>
 </head>
@@ -61,48 +86,25 @@ details.toggle>summary{cursor:pointer}
 <main>
 <nav class="breadcrumb"><a href="index.html">RADIAL</a> / ピンレベル解説</nav>
 <h1 class="page-title">ピンレベル解説</h1>
-<ul>
-<li>ブロンズ9<br />9%(18万点)を達成しつつ、3系列が3%(3万点)以上を達成している状態。<br />本来のボーナスに割増で1.3倍が貰える。</li>
-</ul>
-<ul>
-<li>ブロンズ15<br />15％(60万点)を達成しつつ、３系列が6%(9万点)以上を達成している状態。<br />本来のボーナスに割増で1.4倍が貰える。<br />ブロンズ9も同時達成の場合は合わせて1.7倍になる。</li>
-</ul>
-<ul>
-<li>SP<br />150万点を1年間で1回集めた人</li>
-</ul>
-<ul>
-<li>GP<br />150万点を1年間で3回集めた人</li>
-</ul>
-<ul>
-<li>PT　(プラチナム)<br />150万点〜1年間で6回集めつつ、尚且つ3ヶ月連続達成をした人<br /><br />【例】<br />9月、11月、12月、1月、4月、5月など11〜1月が3ヶ月連続になってる必要がある。<br />9月、10月、12月、1月、5月、6月など3ヶ月連続を含めてなかったらPT達成にならない。</li>
-</ul>
-<ul>
-<li>FPT　(ファウンダーズプラチナム)<br />150万点を9月から翌年8月まで12ヶ月連続で達成した人。</li>
-</ul>
-<ul>
-<li>ルビー<br />独立してるチームを含めずに1ヶ月で300万点集めた人</li>
-</ul>
-<ul>
-<li>ファウンダーズルビー<br />独立してるチームを含めずに300万点を9月から翌年8月まで12ヶ月連続で達成した人。<br />大抵の人は300万点行く前にチームが独立するので滅多に居ない。</li>
-</ul>
-<ul>
-<li>サファイア<br />9月から8月までの中で２系列が同月に6回以上の150万点を達成しつつ、それ以外のチームでパーソナルボリュームで60万点を集めてる人</li>
-</ul>
-<ul>
-<li>ファウンダーズサファイア<br />9月から8月まで全ての月で２系列が150万点を達成しつつ、それ以外のチームでパーソナルボリュームで毎月60万点を集めてる人</li>
-</ul>
-<ul>
-<li>エメラルド<br />9月から8月までの中で３系列が6回以上の150万点を達成してる人</li>
-</ul>
-<ul>
-<li>ファウンダーズエメラルド<br />9月から8月まで全ての月で３系列が150万点を達成してる人</li>
-</ul>
-<ul>
-<li>ダイヤモンド<br />9月から8月までの中で6系列が6回以上の150万点を達成してる人</li>
-</ul>
-<ul>
-<li>ファウンダーズダイヤモンド<br />9月から8月まで全ての月で6系列が150万点を達成してる人</li>
-</ul>
+<nav class="toc" aria-label="目次"><p class="toc-title">目次</p><div class="toc-links"><a href="#sec-1">まず目指す2つ</a><a href="#sec-2">150万点を集める回数</a><a href="#sec-3">300万点のピン</a><a href="#sec-4">系列で見る上位ピン</a></div></nav>
+<h2 id="sec-1">まず目指す2つ</h2>
+<section class="def-card"><h3 class="def-term">ブロンズ9</h3><p>9%(18万点)を達成しつつ、3系列が3%(3万点)以上を達成している状態。</p><p>本来のボーナスに割増で1.3倍が貰える。</p></section>
+<section class="def-card"><h3 class="def-term">ブロンズ15</h3><p>15％(60万点)を達成しつつ、３系列が6%(9万点)以上を達成している状態。</p><p>本来のボーナスに割増で1.4倍が貰える。</p><p>ブロンズ9も同時達成の場合は合わせて1.7倍になる。</p></section>
+<h2 id="sec-2">150万点を集める回数</h2>
+<section class="def-card"><h3 class="def-term">SP</h3><p>150万点を1年間で1回集めた人</p></section>
+<section class="def-card"><h3 class="def-term">GP</h3><p>150万点を1年間で3回集めた人</p></section>
+<section class="def-card"><h3 class="def-term">PT　(プラチナム)</h3><p>150万点〜1年間で6回集めつつ、尚且つ3ヶ月連続達成をした人</p><p>【例】</p><p>9月、11月、12月、1月、4月、5月など11〜1月が3ヶ月連続になってる必要がある。</p><p>9月、10月、12月、1月、5月、6月など3ヶ月連続を含めてなかったらPT達成にならない。</p></section>
+<section class="def-card"><h3 class="def-term">FPT　(ファウンダーズプラチナム)</h3><p>150万点を9月から翌年8月まで12ヶ月連続で達成した人。</p></section>
+<h2 id="sec-3">300万点のピン</h2>
+<section class="def-card"><h3 class="def-term">ルビー</h3><p>独立してるチームを含めずに1ヶ月で300万点集めた人</p></section>
+<section class="def-card"><h3 class="def-term">ファウンダーズルビー</h3><p>独立してるチームを含めずに300万点を9月から翌年8月まで12ヶ月連続で達成した人。</p><p>大抵の人は300万点行く前にチームが独立するので滅多に居ない。</p></section>
+<h2 id="sec-4">系列で見る上位ピン</h2>
+<section class="def-card"><h3 class="def-term">サファイア</h3><p>9月から8月までの中で２系列が同月に6回以上の150万点を達成しつつ、それ以外のチームでパーソナルボリュームで60万点を集めてる人</p></section>
+<section class="def-card"><h3 class="def-term">ファウンダーズサファイア</h3><p>9月から8月まで全ての月で２系列が150万点を達成しつつ、それ以外のチームでパーソナルボリュームで毎月60万点を集めてる人</p></section>
+<section class="def-card"><h3 class="def-term">エメラルド</h3><p>9月から8月までの中で３系列が6回以上の150万点を達成してる人</p></section>
+<section class="def-card"><h3 class="def-term">ファウンダーズエメラルド</h3><p>9月から8月まで全ての月で３系列が150万点を達成してる人</p></section>
+<section class="def-card"><h3 class="def-term">ダイヤモンド</h3><p>9月から8月までの中で6系列が6回以上の150万点を達成してる人</p></section>
+<section class="def-card"><h3 class="def-term">ファウンダーズダイヤモンド</h3><p>9月から8月まで全ての月で6系列が150万点を達成してる人</p></section>
 <div class="callout gray_bg"><span class="callout-icon">🇺🇸</span><div class="callout-body"><p>Global Award Recognition</p></div></div>
 <a class="bookmark" href="https://drive.google.com/file/d/1rUc-1-4hK3QCvc1oSugJ6zyDeYhmLYE_/view?usp=drive_link" target="_blank" rel="noopener"><span class="bm-title">Google Drive ファイル</span><span class="bm-url">drive.google.com</span></a>
 </main>

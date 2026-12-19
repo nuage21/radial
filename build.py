@@ -120,6 +120,8 @@ def bookmark_html(url):
             f'<span class="bm-title">{html.escape(bookmark_label(url))}</span>'
             f'<span class="bm-url">{html.escape(host)}</span></a>')
 
+CURRENT_SLUG = ""
+_heading_n = 0
 def convert(body):
     body = body.replace("Muse活用ガイド｜はじめ方・紹介コード・使い方まとめ", "Muse活用ガイド")
     body = body.replace("\\.", ".")
@@ -195,7 +197,10 @@ def convert(body):
             ref = m.group(1).replace("&amp;", "&")
             fn = image_map.get(ref)
             if fn:
-                out.append(f'<img class="page-img" src="{image_data_uri(fn)}" alt="" loading="lazy">')
+                img = f'<img class="page-img" src="{image_data_uri(fn)}" alt="" loading="lazy">'
+                if CURRENT_SLUG in ("initial-setup", "initial-setup-missed"):
+                    img = f'<figure class="step-fig">{img}</figure>'
+                out.append(img)
             else:
                 out.append('<p class="missing-img">（画像を移行できませんでした）</p>')
             i += 1; continue
@@ -214,23 +219,44 @@ def convert(body):
                 buf.append(lines[i].strip()); i += 1
             i += 1
             cls = f' class="h-{m.group(2)}"' if m.group(2) else ""
-            out.append(f"<h{m.group(1)}{cls}>{inline(' '.join(buf))}</h{m.group(1)}>"); continue
+            globals().__setitem__("_heading_n", _heading_n + 1)
+            out.append(f'<h{m.group(1)} id="sec-{_heading_n}"{cls}>{inline(" ".join(buf))}</h{m.group(1)}>'); continue
         m = re.match(r"(#{1,3})\s+(.*)", s)
         if m:
             close_list(); lv = len(m.group(1))
-            out.append(f"<h{lv}>{inline(m.group(2))}</h{lv}>"); i += 1; continue
+            globals().__setitem__("_heading_n", _heading_n + 1)
+            out.append(f'<h{lv} id="sec-{_heading_n}">{inline(m.group(2))}</h{lv}>'); i += 1; continue
         if s == "---":
             close_list(); out.append("<hr>"); i += 1; continue
         m = re.match(r"(\s*)-\s+(.*)", line)
         if m:
-            if list_type != "ul": close_list(); out.append("<ul>"); list_type = "ul"
-            out.append(f"<li>{inline(m.group(2))}</li>"); i += 1; continue
+            item = m.group(2)
+            parts = re.split(r"<br\s*/?>", item)
+            first = re.sub(r"</?b>", "", parts[0]).strip()
+            # 用語・名称＋説明の形はカードにする（ピンレベル／用語集／ミーティング解説）
+            if CURRENT_SLUG in ("pin-level", "glossary", "meeting-guide") and len(parts) > 1 and len(first) <= 32:
+                close_list()
+                rest = "".join(f"<p>{inline(x.strip())}</p>" for x in parts[1:] if x.strip())
+                out.append(f'<section class="def-card"><h3 class="def-term">{inline(first)}</h3>{rest}</section>')
+                i += 1; continue
+            if list_type != "ul": close_list(); out.append('<ul class="plain-list">'); list_type = "ul"
+            chip = ""
+            for color, cls in (("青 …", "dot-blue"), ("黄 …", "dot-yellow"), ("赤 …", "dot-red")):
+                if item.startswith(color):
+                    chip = f'<span class="dot {cls}"></span>'; break
+            out.append(f"<li>{chip}{inline(item)}</li>"); i += 1; continue
         m = re.match(r"(\s*)\d+\.\s+(.*)", line)
         if m:
-            if list_type != "ol": close_list(); out.append("<ol>"); list_type = "ol"
+            if list_type != "ol": close_list(); out.append('<ol class="steps">'); list_type = "ol"
             out.append(f"<li>{inline(m.group(2))}</li>"); i += 1; continue
         close_list()
-        out.append(f"<p>{inline(s)}</p>"); i += 1
+        if s.startswith("<b>Q."):
+            qa = re.split(r"<br\s*/?>", s)
+            q = inline(qa[0]); a = inline(" ".join(x.strip() for x in qa[1:]))
+            out.append(f'<section class="faq-card"><p class="faq-q">{q}</p><p class="faq-a">{a}</p></section>')
+        else:
+            out.append(f"<p>{inline(s)}</p>")
+        i += 1
     close_list()
     return "\n".join(out)
 
@@ -243,12 +269,12 @@ main{max-width:720px;margin:0 auto;padding:48px 24px 96px}
 .breadcrumb a{color:#9b9b9b;text-decoration:none}
 .breadcrumb a:hover{background:#2c2c2c;border-radius:4px}
 h1.page-title{font-size:40px;font-weight:700;line-height:1.2;margin:0 0 28px;word-break:keep-all;overflow-wrap:anywhere}
-h1{font-size:28px;margin:32px 0 10px} h2{font-size:23px;margin:28px 0 8px} h3{font-size:19px;margin:22px 0 6px} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
+h1{font-size:26px;margin:40px 0 12px;padding:10px 14px;background:#252525;border-left:5px solid #2eaadc;border-radius:8px} h2{font-size:22px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid #333} h3{font-size:18px;margin:24px 0 6px;color:#fff} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
 h2.h-blue{color:#529cca;margin-bottom:2px} h2.h-gray_bg{background:#2c2c2c;padding:6px 12px;border-radius:6px}
 p{margin:6px 0} ul,ol{margin:6px 0;padding-left:26px} li{margin:3px 0}
 hr{border:none;height:14px;margin:4px 0}
 a{color:#d4d4d4}
-.callout{display:flex;gap:10px;background:#252525;border-radius:8px;padding:14px 16px;margin:36px 0 10px}
+.callout{display:flex;gap:10px;background:#252525;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:14px 0 10px}
 h1.page-title + .callout{margin-top:10px}
 .callout.ev-card{margin:6px 0}
 .callout.blue_bg{background:#1c2b3a}.callout.orange_bg{background:#36291f}
@@ -284,6 +310,31 @@ details.toggle>summary{cursor:pointer}
 .copy-btn:active{opacity:.85}
 .copy-done{margin-left:12px;color:#4dab9a;font-weight:600}
 .copy-text{max-height:420px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+
+.toc{background:#202020;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:0 0 8px}
+.toc-title{margin:0 0 8px;font-weight:700;color:#fff}
+.toc-links{display:flex;flex-wrap:wrap;gap:8px}
+.toc-links a{background:#2c2c2c;border:1px solid #3a3a3a;border-radius:999px;padding:5px 12px;text-decoration:none;font-size:14px;line-height:1.4}
+.def-card{background:#222;border:1px solid #333;border-left:5px solid #2eaadc;border-radius:12px;padding:14px 16px;margin:10px 0}
+.def-term{margin:0 0 6px;font-size:20px;color:#fff}
+.def-card p{margin:4px 0;color:#e6e6e6}
+.faq-card{background:#222;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:10px 0}
+.faq-q{margin:0 0 6px;color:#fff}.faq-a{margin:0}
+ol.steps{list-style:none;counter-reset:step;padding-left:0}
+ol.steps>li{counter-increment:step;position:relative;background:#222;border:1px solid #333;border-radius:12px;padding:12px 14px 12px 52px;margin:10px 0}
+ol.steps>li::before{content:counter(step);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:#2eaadc;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+ul.plain-list>li{margin:7px 0}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.dot-blue{background:#529cca}.dot-yellow{background:#e8c547}.dot-red{background:#e05d5d}
+.step-fig{margin:0;counter-increment:figstep}
+main{counter-reset:figstep}
+.step-fig{position:relative}
+.step-fig::before{content:"手順 " counter(figstep);display:inline-block;background:#2eaadc;color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:3px 12px;margin:18px 0 2px}
+.bookmark{border-radius:12px;background:#202020;padding:16px}
+.page-link{background:#202020;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:8px 0}
+td:first-child{color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#1e1e1e}
+img.page-img{border:1px solid #333}
 @media(max-width:600px){table{font-size:14px}td{padding:8px}main{padding:32px 18px 72px}.breadcrumb{margin:-8px -18px 24px;padding:12px 18px}h1.page-title{font-size:28px}}
 """
 
@@ -328,7 +379,16 @@ def render_mtg():
     return "\n".join(out)
 
 def page_html(p):
+    global CURRENT_SLUG, _heading_n
+    CURRENT_SLUG = p["slug"]; _heading_n = 0
     body = render_mtg() if p["slug"] == "mtg-schedule" else convert(p["body"])
+    if p["slug"] in ("portal-guide", "portal-line-guide", "muse-guide", "pin-level", "meeting-guide", "glossary", "olive"):
+        heads = re.findall(r'<h([12]) id="(sec-\d+)"[^>]*>(.*?)</h\1>', body)
+        heads = [(i, re.sub(r"<[^>]+>", "", t).strip()) for _, i, t in heads]
+        if len(heads) >= 3:
+            toc = '<nav class="toc" aria-label="目次"><p class="toc-title">目次</p><div class="toc-links">' + "".join(
+                f'<a href="#{i}">{html.escape(t)}</a>' for i, t in heads) + "</div></nav>"
+            body = toc + "\n" + body
     crumb_title = "Muse活用ガイド" if p["slug"] == "muse-guide" else p["title"]
     crumb = "" if p["slug"] in ("index", "olive") else '<nav class="breadcrumb"><a href="index.html">RADIAL</a> / ' + html.escape(crumb_title) + "</nav>"
     if p["slug"] == "muse-guide":

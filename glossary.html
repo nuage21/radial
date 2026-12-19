@@ -13,12 +13,12 @@ main{max-width:720px;margin:0 auto;padding:48px 24px 96px}
 .breadcrumb a{color:#9b9b9b;text-decoration:none}
 .breadcrumb a:hover{background:#2c2c2c;border-radius:4px}
 h1.page-title{font-size:40px;font-weight:700;line-height:1.2;margin:0 0 28px;word-break:keep-all;overflow-wrap:anywhere}
-h1{font-size:28px;margin:32px 0 10px} h2{font-size:23px;margin:28px 0 8px} h3{font-size:19px;margin:22px 0 6px} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
+h1{font-size:26px;margin:40px 0 12px;padding:10px 14px;background:#252525;border-left:5px solid #2eaadc;border-radius:8px} h2{font-size:22px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid #333} h3{font-size:18px;margin:24px 0 6px;color:#fff} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
 h2.h-blue{color:#529cca;margin-bottom:2px} h2.h-gray_bg{background:#2c2c2c;padding:6px 12px;border-radius:6px}
 p{margin:6px 0} ul,ol{margin:6px 0;padding-left:26px} li{margin:3px 0}
 hr{border:none;height:14px;margin:4px 0}
 a{color:#d4d4d4}
-.callout{display:flex;gap:10px;background:#252525;border-radius:8px;padding:14px 16px;margin:36px 0 10px}
+.callout{display:flex;gap:10px;background:#252525;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:14px 0 10px}
 h1.page-title + .callout{margin-top:10px}
 .callout.ev-card{margin:6px 0}
 .callout.blue_bg{background:#1c2b3a}.callout.orange_bg{background:#36291f}
@@ -54,6 +54,31 @@ details.toggle>summary{cursor:pointer}
 .copy-btn:active{opacity:.85}
 .copy-done{margin-left:12px;color:#4dab9a;font-weight:600}
 .copy-text{max-height:420px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+
+.toc{background:#202020;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:0 0 8px}
+.toc-title{margin:0 0 8px;font-weight:700;color:#fff}
+.toc-links{display:flex;flex-wrap:wrap;gap:8px}
+.toc-links a{background:#2c2c2c;border:1px solid #3a3a3a;border-radius:999px;padding:5px 12px;text-decoration:none;font-size:14px;line-height:1.4}
+.def-card{background:#222;border:1px solid #333;border-left:5px solid #2eaadc;border-radius:12px;padding:14px 16px;margin:10px 0}
+.def-term{margin:0 0 6px;font-size:20px;color:#fff}
+.def-card p{margin:4px 0;color:#e6e6e6}
+.faq-card{background:#222;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:10px 0}
+.faq-q{margin:0 0 6px;color:#fff}.faq-a{margin:0}
+ol.steps{list-style:none;counter-reset:step;padding-left:0}
+ol.steps>li{counter-increment:step;position:relative;background:#222;border:1px solid #333;border-radius:12px;padding:12px 14px 12px 52px;margin:10px 0}
+ol.steps>li::before{content:counter(step);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:#2eaadc;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+ul.plain-list>li{margin:7px 0}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.dot-blue{background:#529cca}.dot-yellow{background:#e8c547}.dot-red{background:#e05d5d}
+.step-fig{margin:0;counter-increment:figstep}
+main{counter-reset:figstep}
+.step-fig{position:relative}
+.step-fig::before{content:"手順 " counter(figstep);display:inline-block;background:#2eaadc;color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:3px 12px;margin:18px 0 2px}
+.bookmark{border-radius:12px;background:#202020;padding:16px}
+.page-link{background:#202020;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:8px 0}
+td:first-child{color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#1e1e1e}
+img.page-img{border:1px solid #333}
 @media(max-width:600px){table{font-size:14px}td{padding:8px}main{padding:32px 18px 72px}.breadcrumb{margin:-8px -18px 24px;padding:12px 18px}h1.page-title{font-size:28px}}
 </style>
 </head>
@@ -61,66 +86,33 @@ details.toggle>summary{cursor:pointer}
 <main>
 <nav class="breadcrumb"><a href="index.html">RADIAL</a> / 業界用語集</nav>
 <h1 class="page-title">業界用語集</h1>
-<ul>
-<li>デモ<br />製品のデモンストレーション。<br />アムウェイ製品の良さを伝える実演。<br />最近そんなにやらない。</li>
-</ul>
-<ul>
-<li>マケ<br />セールス&amp;マーケティングプラン。<br />アムウェイのプラン説明のこと。<br />オポチュニティミーティング(略してOM、オーエム)ともいう。</li>
-</ul>
-<ul>
-<li>ABO<br />アムウェイビジネスオーナー</li>
-</ul>
-<ul>
-<li>プライムカスタマー(PC)<br />年会費なし、ビジネス資格のないメンバー。</li>
-</ul>
-<ul>
-<li>ピンレベル<br />アムウェイにおけるランク付け。<br />高いピンほど平均収入が高い。</li>
-</ul>
-<ul>
-<li>ハイピン<br />ピンの高い成功者のこと。ハイヤーピン。<br />サファイア以上。</li>
-</ul>
-<ul>
-<li>フロント<br />自分が直接伝えた人のこと</li>
-</ul>
-<ul>
-<li>セカンド<br />フロントのフロント。自分から見て2段奥</li>
-</ul>
-<ul>
-<li>サード<br />セカンドのフロント。自分から見て3段奥</li>
-</ul>
-<ul>
-<li>スポンサー<br />自分にアムウェイ伝えてくれた人</li>
-</ul>
-<ul>
-<li>アップライン<br />自分にアムウェイが伝わるまで、チャンスをリレーしてくれた人たち全て</li>
-</ul>
-<ul>
-<li>クオリファイ<br />達成のこと。</li>
-</ul>
-<ul>
-<li>リクオリファイ<br />以前に達成したピンレベルを再達成すること。</li>
-</ul>
-<ul>
-<li>GAR<br />グローバルアワードレコグニション<br />ジーエーアールともいわれる。<br />EX Dia以上の達成はGARでのポイントによる。<br />GAR 100ポイント以上は世界でも数組。<br />日本では中島薫D.CAのみ。</li>
-</ul>
-<ul>
-<li>ラリー<br />いろんなゲストが登場して、スピーチするミーティング形式のこと。</li>
-</ul>
-<ul>
-<li>ワンデーセミナー<br />1日まるまるのスケジュールのミーティング。<br />ほとんど無い。</li>
-</ul>
-<ul>
-<li>宿泊セミナー<br />2日かけたスケジュールのミーティング。<br />ほとんど無い。</li>
-</ul>
-<ul>
-<li>MASMEDIA<br />マスメディア。増田恭久&amp;真喜子チームの通称。</li>
-</ul>
-<ul>
-<li>LANDSAT<br />ランドサット。安積チームの通称。</li>
-</ul>
-<ul>
-<li>LANDSAT AWARD<br />LANDSATチームの表彰パーティ。<br />3日間5開催、1,200人の着席パーティ。<br />LANDSATチームのメンバーは、ここの表彰を夢見て目指してる。</li>
-</ul>
+<nav class="toc" aria-label="目次"><p class="toc-title">目次</p><div class="toc-links"><a href="#sec-1">基本の言葉</a><a href="#sec-2">人のつながり</a><a href="#sec-3">達成と表彰</a><a href="#sec-4">会の形</a><a href="#sec-5">チームの呼び名</a></div></nav>
+<h2 id="sec-1">基本の言葉</h2>
+<section class="def-card"><h3 class="def-term">デモ</h3><p>製品のデモンストレーション。</p><p>アムウェイ製品の良さを伝える実演。</p><p>最近そんなにやらない。</p></section>
+<section class="def-card"><h3 class="def-term">マケ</h3><p>セールス&amp;マーケティングプラン。</p><p>アムウェイのプラン説明のこと。</p><p>オポチュニティミーティング(略してOM、オーエム)ともいう。</p></section>
+<section class="def-card"><h3 class="def-term">ABO</h3><p>アムウェイビジネスオーナー</p></section>
+<section class="def-card"><h3 class="def-term">プライムカスタマー(PC)</h3><p>年会費なし、ビジネス資格のないメンバー。</p></section>
+<section class="def-card"><h3 class="def-term">ピンレベル</h3><p>アムウェイにおけるランク付け。</p><p>高いピンほど平均収入が高い。</p></section>
+<section class="def-card"><h3 class="def-term">ハイピン</h3><p>ピンの高い成功者のこと。ハイヤーピン。</p><p>サファイア以上。</p></section>
+<h2 id="sec-2">人のつながり</h2>
+<div class="callout blue_bg"><span class="callout-icon">🧭</span><div class="callout-body"><p>あなた → フロント → セカンド → サード</p></div></div>
+<section class="def-card"><h3 class="def-term">フロント</h3><p>自分が直接伝えた人のこと</p></section>
+<section class="def-card"><h3 class="def-term">セカンド</h3><p>フロントのフロント。自分から見て2段奥</p></section>
+<section class="def-card"><h3 class="def-term">サード</h3><p>セカンドのフロント。自分から見て3段奥</p></section>
+<section class="def-card"><h3 class="def-term">スポンサー</h3><p>自分にアムウェイ伝えてくれた人</p></section>
+<section class="def-card"><h3 class="def-term">アップライン</h3><p>自分にアムウェイが伝わるまで、チャンスをリレーしてくれた人たち全て</p></section>
+<h2 id="sec-3">達成と表彰</h2>
+<section class="def-card"><h3 class="def-term">クオリファイ</h3><p>達成のこと。</p></section>
+<section class="def-card"><h3 class="def-term">リクオリファイ</h3><p>以前に達成したピンレベルを再達成すること。</p></section>
+<section class="def-card"><h3 class="def-term">GAR</h3><p>グローバルアワードレコグニション</p><p>ジーエーアールともいわれる。</p><p>EX Dia以上の達成はGARでのポイントによる。</p><p>GAR 100ポイント以上は世界でも数組。</p><p>日本では中島薫D.CAのみ。</p></section>
+<h2 id="sec-4">会の形</h2>
+<section class="def-card"><h3 class="def-term">ラリー</h3><p>いろんなゲストが登場して、スピーチするミーティング形式のこと。</p></section>
+<section class="def-card"><h3 class="def-term">ワンデーセミナー</h3><p>1日まるまるのスケジュールのミーティング。</p><p>ほとんど無い。</p></section>
+<section class="def-card"><h3 class="def-term">宿泊セミナー</h3><p>2日かけたスケジュールのミーティング。</p><p>ほとんど無い。</p></section>
+<h2 id="sec-5">チームの呼び名</h2>
+<section class="def-card"><h3 class="def-term">MASMEDIA</h3><p>マスメディア。増田恭久&amp;真喜子チームの通称。</p></section>
+<section class="def-card"><h3 class="def-term">LANDSAT</h3><p>ランドサット。安積チームの通称。</p></section>
+<section class="def-card"><h3 class="def-term">LANDSAT AWARD</h3><p>LANDSATチームの表彰パーティ。</p><p>3日間5開催、1,200人の着席パーティ。</p><p>LANDSATチームのメンバーは、ここの表彰を夢見て目指してる。</p></section>
 </main>
 <script>
 async function copyPre(btn){
