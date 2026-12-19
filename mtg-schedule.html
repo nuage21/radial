@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MTGスケジュール</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#191919;color:#d4d4d4;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.65;font-size:16px}
+main{max-width:720px;margin:0 auto;padding:48px 24px 96px}
+.breadcrumb{font-size:14px;color:#9b9b9b;margin-bottom:24px}
+.breadcrumb a{color:#9b9b9b;text-decoration:none}
+.breadcrumb a:hover{background:#2c2c2c;border-radius:4px}
+h1.page-title{font-size:40px;font-weight:700;line-height:1.2;margin:0 0 28px}
+h1{font-size:28px;margin:32px 0 10px} h2{font-size:23px;margin:28px 0 8px} h3{font-size:19px;margin:22px 0 6px}
+h2.h-blue{color:#529cca} h2.h-gray_bg{background:#2c2c2c;padding:6px 12px;border-radius:6px}
+p{margin:6px 0} ul,ol{margin:6px 0;padding-left:26px} li{margin:3px 0}
+hr{border:none;height:14px;margin:4px 0}
+a{color:#d4d4d4}
+.callout{display:flex;gap:10px;background:#252525;border-radius:8px;padding:14px 16px;margin:36px 0 10px}
+h1.page-title + .callout{margin-top:10px}
+.callout.blue_bg{background:#1c2b3a}.callout.orange_bg{background:#36291f}
+.callout.red_bg{background:#3a2323}.callout.yellow_bg{background:#37301c}
+.callout-icon{font-size:18px;line-height:1.5}
+.callout-body{flex:1;min-width:0}.callout-body h2{margin:0;font-size:20px}
+.callout-body p:first-child{margin-top:0}.callout-body p:last-child{margin-bottom:0}
+.page-link{display:flex;align-items:center;gap:8px;padding:5px 6px;border-radius:6px;text-decoration:none;font-weight:500}
+.page-link:hover{background:#2c2c2c}
+.page-icon{opacity:.75}
+.bookmark{display:block;border:1px solid #2f2f2f;border-radius:8px;padding:12px 16px;margin:8px 0;text-decoration:none}
+.bookmark:hover{background:#252525}
+.bm-title{display:block;font-weight:500;overflow-wrap:anywhere}
+.bm-url{display:block;font-size:13px;color:#9b9b9b;margin-top:2px}
+.page-img{max-width:100%;border-radius:8px;margin:10px 0;display:block}
+pre{background:#252525;border-radius:8px;padding:16px;overflow-x:auto;font-size:14px;line-height:1.6}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#2c2c2c;border-radius:4px;padding:1px 5px}
+pre code{background:none;padding:0}
+blockquote{border-left:3px solid #d4d4d4;margin:12px 0;padding:2px 0 2px 16px}
+.table-wrap{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td{border:1px solid #2f2f2f;padding:8px 12px;vertical-align:top}
+tr:first-child td{background:#252525;font-weight:600}
+.c-orange{color:#ffa344}
+.mention{text-decoration:none;border-bottom:1px solid #4a4a4a}
+details.toggle{margin:16px 0}
+details.toggle>summary{cursor:pointer}
+.copy-box{border:1px solid #2f2f2f;border-radius:8px;padding:16px;margin:12px 0}
+.copy-btn{display:inline-block;background:#2eaadc;color:#fff;border:none;border-radius:6px;padding:10px 22px;font-size:16px;font-weight:600;cursor:pointer}
+.copy-btn:active{opacity:.85}
+.copy-done{margin-left:12px;color:#4dab9a;font-weight:600}
+.copy-text{max-height:420px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:600px){main{padding:32px 18px 72px}h1.page-title{font-size:32px}}
+</style>
+</head>
+<body>
+<main>
+<nav class="breadcrumb"><a href="index.html">RADIAL</a> / MTGスケジュール</nav>
+<h1 class="page-title">MTGスケジュール</h1>
+<div class="callout blue_bg"><span class="callout-icon">🏠</span><div class="callout-body"><p><b>MASMEDIA ROOM</b> ｜ 月額 1,000円</p></div></div>
+<a class="bookmark" href="https://www.masmedia.co.jp/" target="_blank" rel="noopener"><span class="bm-title">MASMEDIA ROOM</span><span class="bm-url">www.masmedia.co.jp</span></a>
+<h2 class="h-blue">12月</h2>
+<div class="callout orange_bg"><span class="callout-icon">🏆</span><div class="callout-body"><p><b>12/20(日)　11:00〜16:00</b></p><p><b>神戸クリスマスラリー</b></p><p>📍 神戸国際展示場</p><p>💴 6,500円</p></div></div>
+<div class="callout orange_bg"><span class="callout-icon">🏆</span><div class="callout-body"><p><b>12/20(日)　18:00〜23:00</b></p><p><b>神戸クリスマスパーティ</b></p><p>📍 神戸国際展示場</p><p>💴 ビュッフェ 20,000円 ／ コース 29,000円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>12/23(水)　20:00〜22:00</b></p><p><b>マスメディア アチーブメントパーティー2026 ダイジェスト映像</b></p><p>📍 MASMEDIA ROOM</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>12/24(木)　19:30〜20:30</b></p><p><b>LSC 増田浩一</b></p><p>👤 増田浩一</p><p>📍 アムウェイプラザ大阪</p><p>💴 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>12/26(土)　19:30〜21:00</b></p><p><b>合同ホームMTG</b></p><p>📍 アムウェイプラザ大阪</p><p>💴 現地 1,000円 ／ Zoom 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>12/27(日)　21:00〜23:00</b></p><p><b>CRESCENT月初</b></p><p>📍 GAR HAUS</p><p>💴 現地 1,000円 ／ Zoom 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>12/28(月)　19:30〜22:00</b></p><p><b>Diamond Project</b></p><p>👤 佐藤豪祐</p><p>💴 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>12/30(水)　20:00〜22:00</b></p><p><b>LSC</b></p><p>👤 増田浩一</p><p>📍 MASMEDIA ROOM</p></div></div>
+<h2 class="h-blue">2027年1月</h2>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>1/3(日)　12:30〜16:30</b></p><p><b>MASMEDIA New year MTG</b></p><p>📍 みやこめっせ3F</p><p>💴 5,000円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>1/3(日)　19:30〜22:00</b></p><p><b>MAKIKO MASUDA 50th Birthday Party</b></p><p>📍 ハイアット リージェンシー 京都</p><p>👔 ドレスコード：カジュアル（ハイアットに相応しい服装で）</p><p>💴 10,000円（軽食付き）</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>1/8(金)　19:30〜20:30</b></p><p><b>OM 増田浩一</b></p><p>👤 増田浩一</p><p>📍 アムウェイプラザ大阪</p><p>💴 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>1/12(火)　19:30〜20:30</b></p><p><b>LSC 増田浩一</b></p><p>👤 増田浩一</p><p>📍 アムウェイプラザ大阪</p><p>💴 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>1/14(木)</b></p><p><b>大阪Heckel MTG</b></p><p>🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30</p><p>📍 グランキューブ大阪5階メインホール</p><p>💴 各 2,500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>1/15(金)　20:00〜21:00</b></p><p><b>CRESCENTプロダクツ</b></p><p>👤 宅間広記</p><p>📍 GAR HAUS</p><p>💴 現地 1,000円 ／ Zoom 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>1/21(木)　20:00〜22:00</b></p><p><b>名古屋LSC</b></p><p>📍 アムウェイプラザ名古屋</p><p>💴 現地 1,000円 ／ Zoom 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>1/28(木)　19:30〜22:00</b></p><p><b>Diamond Project</b></p><p>👤 岡田豊</p><p>💴 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>1/31(日)　20:00〜22:00</b></p><p><b>CRESCENT月初</b></p><p>📍 GAR HAUS</p><p>💴 現地 1,000円 ／ Zoom 500円</p></div></div>
+<h2 class="h-blue">2027年2月</h2>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>2/8(月)</b></p><p><b>大阪Heckel MTG</b></p><p>🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30</p><p>📍 グランキューブ大阪5階メインホール</p><p>💴 各 2,500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>2/10(水)　20:00〜22:00</b></p><p><b>OMアムプラ</b></p><p>📍 アムウェイプラザ大阪</p><p>💴 現地 1,000円 ／ Zoom 500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>2/21(日)　19:00〜21:00</b></p><p><b>夜のマスメディアMTG</b></p><p>👤本間愛</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>2/25(木)　19:30〜22:00</b></p><p><b>Diamond Project</b></p><p>👤 北木康之</p><p>💴 500円</p></div></div>
+<h2 class="h-blue">2027年3月</h2>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>3/2(火)</b></p><p><b>大阪Heckel MTG</b></p><p>🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30</p><p>📍 グランキューブ大阪5階メインホール</p><p>💴 各 2,500円</p></div></div>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>3/29(月)　19:30〜22:00</b></p><p><b>Diamond Project</b></p><p>💴 500円</p></div></div>
+<h2 class="h-blue">2027年4月</h2>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>4/13(火)</b></p><p><b>大阪Heckel MTG</b></p><p>🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30</p><p>📍 グランキューブ大阪5階メインホール</p><p>💴 各 2,500円</p></div></div>
+<h2 class="h-blue">2027年5月</h2>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>5/11(火)</b></p><p><b>大阪Heckel MTG</b></p><p>🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30</p><p>📍 グランキューブ大阪5階メインホール</p><p>💴 各 2,500円</p></div></div>
+<h2 class="h-blue">2027年6月</h2>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>6/7(月)</b></p><p><b>大阪Heckel MTG</b></p><p>🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30</p><p>📍 グランキューブ大阪5階メインホール</p><p>💴 各 2,500円</p></div></div>
+<h2 class="h-blue">2027年7月</h2>
+<div class="callout gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>7/22(木)</b></p><p><b>大阪Heckel MTG</b></p><p>🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30</p><p>📍 グランキューブ大阪5階メインホール</p><p>💴 各 2,500円</p></div></div>
+<h2 style="color:#4dab9a">💬 LINE用にコピー</h2>
+<p>Plain Textの隣にある「コードをコピー」を押すと、MTGスケジュールを全期間まとめてコピーできます。</p>
+<div class="copy-box"><button class="copy-btn" type="button" onclick="copySchedule(this)">📋 コピーする</button><span class="copy-done" id="copy-done" role="status"></span><pre class="copy-text" id="copy-text">📅 MTGスケジュール
+
+🏠 MASMEDIA ROOM
+　 月額 1,000円
+
+
+▼ 12月
+━━━━━━━━━━━━
+🏆 12/20(日) 11:00〜16:00
+神戸クリスマスラリー
+📍 神戸国際展示場
+💴 6,500円
+━━━━━━━━━━━━
+🏆 12/20(日) 18:00〜23:00
+神戸クリスマスパーティ
+📍 神戸国際展示場
+💴 ビュッフェ 20,000円 / コース 29,000円
+━━━━━━━━━━━━
+12/23(水) 20:00〜22:00
+マスメディア アチーブメントパーティー2026 ダイジェスト映像
+📍 MASMEDIA ROOM
+━━━━━━━━━━━━
+12/24(木) 19:30〜20:30
+LSC 増田浩一
+📍 アムウェイプラザ大阪
+💴 500円
+━━━━━━━━━━━━
+12/26(土) 19:30〜21:00
+合同ホームMTG
+📍 アムウェイプラザ大阪
+💴 現地 1,000円 / Zoom 500円
+━━━━━━━━━━━━
+12/27(日) 21:00〜23:00
+CRESCENT月初
+📍 GAR HAUS
+💴 現地 1,000円 / Zoom 500円
+━━━━━━━━━━━━
+12/28(月) 19:30〜22:00
+Diamond Project
+👤 佐藤豪祐
+💴 500円
+━━━━━━━━━━━━
+12/30(水) 20:00〜22:00
+LSC
+👤 増田浩一
+📍 MASMEDIA ROOM
+━━━━━━━━━━━━
+
+▼ 2027年1月
+━━━━━━━━━━━━
+1/3(日) 12:30〜16:30
+MASMEDIA New year MTG
+📍 みやこめっせ3F
+💴 5,000円
+━━━━━━━━━━━━
+1/3(日) 19:30〜22:00
+MAKIKO MASUDA 50th Birthday Party
+📍 ハイアット リージェンシー 京都
+👔 ドレスコード：カジュアル（ハイアットに相応しい服装で）
+💴 10,000円
+━━━━━━━━━━━━
+1/8(金) 19:30〜20:30
+OM 増田浩一
+📍 アムウェイプラザ大阪
+💴 500円
+━━━━━━━━━━━━
+1/12(火) 19:30〜20:30
+LSC 増田浩一
+📍 アムウェイプラザ大阪
+💴 500円
+━━━━━━━━━━━━
+1/14(木)
+大阪Heckel MTG
+🕒 1部 15:30〜17:30
+🕒 2部 18:30〜20:30
+📍 グランキューブ大阪5階メインホール
+💴 各 2,500円
+━━━━━━━━━━━━
+1/15(金) 20:00〜21:00
+CRESCENTプロダクツ
+👤 宅間広記
+📍 GAR HAUS
+💴 現地 1,000円 / Zoom 500円
+━━━━━━━━━━━━
+1/21(木) 20:00〜22:00
+名古屋LSC
+📍 アムウェイプラザ名古屋
+💴 現地 1,000円 / Zoom 500円
+━━━━━━━━━━━━
+1/28(木) 19:30〜22:00
+Diamond Project
+👤 岡田豊
+💴 500円
+━━━━━━━━━━━━
+1/31(日) 20:00〜22:00
+CRESCENT月初
+📍 GAR HAUS
+💴 現地 1,000円 / Zoom 500円
+━━━━━━━━━━━━
+
+▼ 2027年2月
+━━━━━━━━━━━━
+2/8(月)
+大阪Heckel MTG
+🕒 1部 15:30〜17:30
+🕒 2部 18:30〜20:30
+📍 グランキューブ大阪5階メインホール
+💴 各 2,500円
+━━━━━━━━━━━━
+2/10(水) 20:00〜22:00
+OMアムプラ
+📍 アムウェイプラザ大阪
+💴 現地 1,000円 / Zoom 500円
+━━━━━━━━━━━━
+2/21(日) 19:00〜21:00
+夜のマスメディアMTG
+━━━━━━━━━━━━
+2/25(木) 19:30〜22:00
+Diamond Project
+👤 北木康之
+💴 500円
+━━━━━━━━━━━━
+
+▼ 2027年3月
+━━━━━━━━━━━━
+3/2(火)
+大阪Heckel MTG
+🕒 1部 15:30〜17:30
+🕒 2部 18:30〜20:30
+📍 グランキューブ大阪5階メインホール
+💴 各 2,500円
+━━━━━━━━━━━━
+3/29(月) 19:30〜22:00
+Diamond Project
+💴 500円
+━━━━━━━━━━━━
+
+▼ 2027年4月
+━━━━━━━━━━━━
+4/13(火)
+大阪Heckel MTG
+🕒 1部 15:30〜17:30
+🕒 2部 18:30〜20:30
+📍 グランキューブ大阪5階メインホール
+💴 各 2,500円
+━━━━━━━━━━━━
+
+▼ 2027年5月
+━━━━━━━━━━━━
+5/11(火)
+大阪Heckel MTG
+🕒 1部 15:30〜17:30
+🕒 2部 18:30〜20:30
+📍 グランキューブ大阪5階メインホール
+💴 各 2,500円
+━━━━━━━━━━━━
+
+▼ 2027年6月
+━━━━━━━━━━━━
+6/7(月)
+大阪Heckel MTG
+🕒 1部 15:30〜17:30
+🕒 2部 18:30〜20:30
+📍 グランキューブ大阪5階メインホール
+💴 各 2,500円
+━━━━━━━━━━━━
+
+▼ 2027年7月
+━━━━━━━━━━━━
+7/22(木)
+大阪Heckel MTG
+🕒 1部 15:30〜17:30
+🕒 2部 18:30〜20:30
+📍 グランキューブ大阪5階メインホール
+💴 各 2,500円
+━━━━━━━━━━━━
+</pre></div>
+<script>
+async function copySchedule(btn){
+  const text=document.getElementById('copy-text').textContent;
+  const done=document.getElementById('copy-done');
+  try{
+    await navigator.clipboard.writeText(text);
+  }catch(e){
+    const ta=document.createElement('textarea');
+    ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,text.length);
+    try{ document.execCommand('copy'); }catch(_){}
+    document.body.removeChild(ta);
+  }
+  done.textContent='コピーしました';
+  btn.textContent='コピーしました ✓';
+  setTimeout(()=>{done.textContent='';btn.textContent='📋 コピーする';},2500);
+}
+</script>
+</main>
+</body>
+</html>
