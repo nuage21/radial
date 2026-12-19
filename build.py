@@ -270,7 +270,7 @@ main{max-width:720px;margin:0 auto;padding:48px 24px 96px}
 .breadcrumb a{color:#9b9b9b;text-decoration:none}
 .breadcrumb a:hover{background:#2c2c2c;border-radius:4px}
 h1.page-title{font-size:40px;font-weight:700;line-height:1.2;margin:0 0 28px;word-break:keep-all;overflow-wrap:anywhere}
-h1{font-size:26px;margin:40px 0 12px;padding:10px 14px;background:#252525;border-left:5px solid #2eaadc;border-radius:8px} h2{font-size:22px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid #333} h3{font-size:18px;margin:24px 0 6px;color:#fff} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
+h1{font-size:26px;margin:40px 0 12px;padding:10px 14px;background:#252525;border-left:5px solid #2eaadc;border-radius:8px} h2{font-size:22px;margin:34px 0 10px;padding-bottom:0;border-bottom:none} body.page-glossary h2,body.page-pin-level h2,body.page-meeting-guide h2{padding-bottom:6px;border-bottom:2px solid #333} h3{font-size:18px;margin:24px 0 6px;color:#fff} h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
 h2.h-blue{color:#529cca;margin-bottom:2px} h2.h-gray_bg{background:#2c2c2c;padding:6px 12px;border-radius:6px}
 p{margin:6px 0} ul,ol{margin:6px 0;padding-left:26px} li{margin:3px 0}
 hr{border:none;height:14px;margin:4px 0}
