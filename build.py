@@ -72,7 +72,7 @@ BOOKMARK_LABELS = [
     ("drive.google.com/file", "Google Drive ファイル"),
     ("claude.ai/artifact", "タイマー"),
     ("boozeuporder.netlify.app", "BOOZE UP BAR 注文ページ"),
-    ("nuage21.github.io/karaoke", "爆唱王"),
+    ("nuage21.github.io/karaoke", "カラオケ動画の作り方"),
     ("line.me/ti/p", "りょーた LINEアカウント"),
     ("line.me/R/ti/p", "Portal LINE公式アカウント"),
     ("nutrilite.jp/products/purpose", "NUTRILITE 製品検索"),
