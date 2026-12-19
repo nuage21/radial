@@ -339,12 +339,12 @@ img.page-img{border:1px solid #333}
 /* トップページ専用：解説ページ見直し前の見た目に戻す */
 body.page-index main{padding-top:48px}
 body.page-index h1.page-title{margin-bottom:28px;color:#d4d4d4;letter-spacing:normal}
-body.page-index .callout{align-items:flex-start;background:#252525;border:1px solid #333;border-left:1px solid #333;border-radius:12px;padding:14px 16px;margin:14px 0 10px}
+body.page-index .callout{align-items:flex-start;background:#252525;border:1px solid #333;border-left:1px solid #333;border-radius:12px;padding:14px 16px;margin:28px 0 12px}
 body.page-index h1.page-title + .callout{margin-top:10px}
 body.page-index .callout-icon{font-size:18px;line-height:1.5}
 body.page-index .callout-body h2{margin:0;padding:0;border-bottom:none;font-size:20px;line-height:1.65;color:#d4d4d4}
-body.page-index p{margin:6px 0;color:#d4d4d4}
-body.page-index hr{display:block;border:none;height:14px;margin:4px 0}
+body.page-index p{margin:12px 0;color:#d4d4d4}
+body.page-index hr{display:block;border:none;height:28px;margin:8px 0}
 body.page-index .page-link{background:transparent;border:none;border-radius:6px;padding:5px 6px;margin:0;color:#d4d4d4;font-weight:500}
 body.page-index .bookmark{background:transparent;border:1px solid #2f2f2f;border-radius:8px;padding:12px 16px;margin:8px 0;color:#d4d4d4}
 body.page-index .page-link:hover,body.page-index .bookmark:hover{background:#2c2c2c;border-color:#2f2f2f}
