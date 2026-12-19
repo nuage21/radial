@@ -122,6 +122,10 @@ def bookmark_html(url):
 
 def convert(body):
     body = body.replace("Muse活用ガイド｜はじめ方・紹介コード・使い方まとめ", "Muse活用ガイド")
+    body = body.replace("\\.", ".")
+    body = re.sub(r'<bookmark source="(https://line\.me/[^"]+)">\s*([^<]+?)\s*</bookmark>',
+                  r'<a class="line-btn" href="\1" target="_blank" rel="noopener">\2</a>', body)
+    body = body.replace("</image>", "")
     lines = body.split("\n")
     out, i, list_type = [], 0, None
     def close_list():
@@ -133,6 +137,8 @@ def convert(body):
         s = line.strip()
         if not s or s in ("<p />", "<p>", "</p>"):
             close_list(); i += 1; continue
+        if s.startswith('<a class="line-btn"'):
+            close_list(); out.append(s); i += 1; continue
         m = re.match(r'<callout(?: icon="([^"]*)")?(?: color="([^"]*)")?>', s)
         if m:
             close_list(); buf = []; i += 1
@@ -270,6 +276,7 @@ tr:first-child td{background:#252525;font-weight:600}
 details.toggle{margin:16px 0}
 details.toggle>summary{cursor:pointer}
 .page-subtitle{font-size:15px;color:#9b9b9b;margin:-18px 0 28px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.line-btn{display:block;text-align:center;background:#06c755;color:#fff;font-weight:700;font-size:17px;border-radius:10px;padding:14px 16px;margin:12px 0;text-decoration:none}
 .copy-box{border:1px solid #2f2f2f;border-radius:8px;padding:16px;margin:12px 0}
 .copy-btn{display:inline-block;background:#2eaadc;color:#fff;border:none;border-radius:6px;padding:10px 22px;font-size:16px;font-weight:600;cursor:pointer}
 .copy-btn:active{opacity:.85}
