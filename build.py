@@ -342,7 +342,7 @@ body.page-index h1.page-title{margin-bottom:28px;color:#d4d4d4;letter-spacing:no
 body.page-index .callout{align-items:flex-start;background:#252525;border:1px solid #333;border-left:1px solid #333;border-radius:12px;padding:14px 16px;margin:14px 0 10px}
 body.page-index h1.page-title + .callout{margin-top:10px}
 body.page-index .callout-icon{font-size:18px;line-height:1.5}
-body.page-index .callout-body h2{margin:0;padding:0 0 6px;border-bottom:2px solid #333;font-size:20px;line-height:1.65;color:#d4d4d4}
+body.page-index .callout-body h2{margin:0;padding:0;border-bottom:none;font-size:20px;line-height:1.65;color:#d4d4d4}
 body.page-index p{margin:6px 0;color:#d4d4d4}
 body.page-index hr{display:block;border:none;height:14px;margin:4px 0}
 body.page-index .page-link{background:transparent;border:none;border-radius:6px;padding:5px 6px;margin:0;color:#d4d4d4;font-weight:500}
