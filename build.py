@@ -204,7 +204,9 @@ def convert(body):
             while i < len(lines) and not lines[i].strip().startswith("```"):
                 buf.append(lines[i]); i += 1
             i += 1
-            out.append('<div class="copy-box"><button class="copy-btn" type="button" onclick="copyPre(this)">📋 コピーする</button><span class="copy-done" role="status"></span>' + f"<pre class=\"copy-text\"><code>{html.escape(chr(10).join(buf))}</code></pre></div>"); continue
+            txt = chr(10).join(buf)
+            hide = ' style="max-height:120px;overflow-y:auto;overflow-x:hidden"' if len(txt) > 200 else ''
+            out.append('<div class="copy-box"><button class="copy-btn" type="button" onclick="copyPre(this)">📋 コピーする</button><span class="copy-done" role="status"></span>' + f"<pre class=\"copy-text\"{hide}><code>{html.escape(txt)}</code></pre></div>"); continue
         m = re.match(r'<h([123])(?: color="([^"]*)")?>', s)
         if m:
             close_list(); buf = []; i += 1
