@@ -51,12 +51,13 @@ def internal_href(url):
     return None
 
 BOOKMARK_LABELS = [
+    ("AKfycbw0dvY1jVWtig9lgOXRfpVkN2ZKhIwgrAnsT_3ndRaLdo2t_VabIOJVXpALwvFO9ZXdGA", "スポーツ対戦表・チーム編成"),
     ("script.google.com", "Portal（表明アプリ）"),
     ("masmedia.co.jp", "MASMEDIA ROOM"),
     ("heckel.ne.jp", "HECKEL DREAMY LINE"),
     ("amwaylive.com", "アムウェイカード ラインナップ"),
     ("qcrecipe.blog.jp", "QCレシピ"),
-    ("youtube.com/playlist", "レシピ動画プレイリスト（YouTube）"),
+    ("youtube.com/playlist", "レシピ（YouTube）"),
     ("notebooklm.google.com/notebook/24db88ba", "Products MASTER（NotebookLM）"),
     ("notebooklm.google.com/notebook/c9e3a6fd", "ABO Business Support（NotebookLM）"),
     ("drive.google.com/drive/folders/17fSpXi5mmosgH7du035dOvErUSdN4Oht", "プロダクツ（Google Drive）"),
