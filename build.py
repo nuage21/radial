@@ -154,8 +154,11 @@ def convert(body, toc=None):
                 buf.append(lines[i]); i += 1
             i += 1
             inner = convert("\n".join(buf), toc)
-            icon = f'<span class="callout-icon">{m.group(1)}</span>' if m.group(1) else ""
-            out.append(f'<div class="callout {m.group(2) or ""}">{icon}<div class="callout-body">{inner}</div></div>')
+            # 「いちばん短い手順」の囲みだけ、番号を左端へ寄せる
+            short = 'いちばん短い手順' in "\n".join(buf)
+            icon = f'<span class="callout-icon">{m.group(1)}</span>' if m.group(1) and not short else ""
+            cls = (m.group(2) or "") + (" short-steps" if short else "")
+            out.append(f'<div class="callout {cls}">{icon}<div class="callout-body">{inner}</div></div>')
             continue
         if s.startswith("<toggle"):
             close_list(); buf = []; i += 1
@@ -172,7 +175,9 @@ def convert(body, toc=None):
                 buf.append(lines[i]); i += 1
             if i < len(lines): buf.append(lines[i]); i += 1
             tbl = "\n".join(buf)
-            tbl = re.sub(r'<table[^>]*>', '<div class="table-wrap"><table>', tbl)
+            # 「やりたいこと／読むところ」表だけ1列目を広くする
+            tbl_cls = ' class="wide-first"' if ('やりたいこと' in tbl and '読むところ' in tbl) else ''
+            tbl = re.sub(r'<table[^>]*>', f'<div class="table-wrap"><table{tbl_cls}>', tbl)
             tbl = tbl.replace("</table>", "</table></div>")
             tbl = re.sub(r"<colgroup>.*?</colgroup>", "", tbl, flags=re.S)
             tbl = re.sub(r"<td>(.*?)</td>", lambda mm: f"<td>{inline(mm.group(1).strip())}</td>", tbl, flags=re.S)
@@ -341,6 +346,9 @@ blockquote{border-left:3px solid #d4d4d4;margin:12px 0;padding:2px 0 2px 16px}
 .table-wrap{overflow-x:auto;margin:12px 0}
 table{border-collapse:collapse;width:100%;font-size:15px;table-layout:fixed}
 td:first-child{width:34%;word-break:keep-all;overflow-wrap:anywhere}
+table.wide-first td:first-child{width:75%}
+.callout.short-steps ol.steps>li{padding-left:42px}
+.callout.short-steps ol.steps>li::before{left:8px}
 td{border:1px solid #2f2f2f;padding:8px 12px;vertical-align:top}
 tr:first-child td{background:#252525;font-weight:600}
 .c-orange{color:#ffa344}
