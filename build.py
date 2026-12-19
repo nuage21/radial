@@ -240,6 +240,7 @@ hr{border:none;height:14px;margin:4px 0}
 a{color:#d4d4d4}
 .callout{display:flex;gap:10px;background:#252525;border-radius:8px;padding:14px 16px;margin:36px 0 10px}
 h1.page-title + .callout{margin-top:10px}
+.callout.ev-card{margin:6px 0}
 .callout.blue_bg{background:#1c2b3a}.callout.orange_bg{background:#36291f}
 .callout.red_bg{background:#3a2323}.callout.yellow_bg{background:#37301c}
 .callout-icon{font-size:18px;line-height:1.5}
@@ -301,7 +302,7 @@ def render_mtg():
                      f'<p><b>{html.escape(ev["title"])}</b></p>']
             for d in ev["detail_lines"]:
                 lines.append(f"<p>{inline(d)}</p>")
-            out.append(f'<div class="callout {ev["color"]}"><span class="callout-icon">{ev["icon"]}</span>'
+            out.append(f'<div class="callout ev-card {ev["color"]}"><span class="callout-icon">{ev["icon"]}</span>'
                        f'<div class="callout-body">{"".join(lines)}</div></div>')
     c = mtg["copy"]
     out.append(f'<h2 style="color:#4dab9a">{html.escape(c["title"])}</h2>')
