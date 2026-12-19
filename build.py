@@ -330,7 +330,7 @@ def render_mtg():
 def page_html(p):
     body = render_mtg() if p["slug"] == "mtg-schedule" else convert(p["body"])
     crumb_title = "Muse活用ガイド" if p["slug"] == "muse-guide" else p["title"]
-    crumb = "" if p["slug"] == "index" else '<nav class="breadcrumb"><a href="index.html">RADIAL</a> / ' + html.escape(crumb_title) + "</nav>"
+    crumb = "" if p["slug"] in ("index", "olive") else '<nav class="breadcrumb"><a href="index.html">RADIAL</a> / ' + html.escape(crumb_title) + "</nav>"
     if p["slug"] == "muse-guide":
         title_html = '<h1 class="page-title">Muse活用ガイド</h1><p class="page-subtitle">はじめ方・紹介コード・使い方まとめ</p>'
     else:
