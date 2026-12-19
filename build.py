@@ -52,7 +52,7 @@ def internal_href(url):
 
 BOOKMARK_LABELS = [
     ("AKfycbw0dvY1jVWtig9lgOXRfpVkN2ZKhIwgrAnsT_3ndRaLdo2t_VabIOJVXpALwvFO9ZXdGA", "スポーツ対戦表・チーム編成"),
-    ("script.google.com", "Portal（表明アプリ）"),
+    ("script.google.com", "Portal"),
     ("masmedia.co.jp", "MASMEDIA ROOM"),
     ("heckel.ne.jp", "HECKEL DREAMY LINE"),
     ("amwaylive.com", "アムウェイカード ラインナップ"),
