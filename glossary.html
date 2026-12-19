@@ -122,5 +122,15 @@ details.toggle>summary{cursor:pointer}
 <li>LANDSAT AWARD<br />LANDSATチームの表彰パーティ。<br />3日間5開催、1,200人の着席パーティ。<br />LANDSATチームのメンバーは、ここの表彰を夢見て目指してる。</li>
 </ul>
 </main>
+<script>
+async function copyPre(btn){
+  const text=btn.parentElement.querySelector('pre').textContent;
+  const done=btn.parentElement.querySelector('.copy-done');
+  try{ await navigator.clipboard.writeText(text); }
+  catch(e){ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,text.length); try{document.execCommand('copy');}catch(_){} document.body.removeChild(ta); }
+  done.textContent='コピーしました'; btn.textContent='コピーしました ✓';
+  setTimeout(()=>{done.textContent='';btn.textContent='📋 コピーする';},2500);
+}
+</script>
 </body>
 </html>

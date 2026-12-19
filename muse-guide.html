@@ -67,7 +67,7 @@ details.toggle>summary{cursor:pointer}
 <hr>
 <h1>紹介コード</h1>
 <p><b>この紹介コードは、宅間さんの紹介コードです。</b><br />下のコードをそのままコピーして使ってください。</p>
-<pre><code>OUSQW2</code></pre>
+<div class="copy-box"><button class="copy-btn" type="button" onclick="copyPre(this)">📋 コピーする</button><span class="copy-done" role="status"></span><pre class="copy-text"><code>OUSQW2</code></pre></div>
 <ul>
 <li>コードを入力すると、紹介特典の対象になります。特典の内容（もらえるトークンの量など）は、入力画面に表示される条件が正式なものです。画面の表示を確認してください。</li>
 <li>紹介リンクを開いただけでは、コードを入力したことにはなりません。設定画面でコードを入力し、確定するまでがセットです。</li>
@@ -91,7 +91,7 @@ details.toggle>summary{cursor:pointer}
 <ol>
 <li><b>紹介コード </b><b><code>OUSQW2</code></b><b> を入力して、確定する</b></li>
 </ol>
-<pre><code>   OUSQW2</code></pre>
+<div class="copy-box"><button class="copy-btn" type="button" onclick="copyPre(this)">📋 コピーする</button><span class="copy-done" role="status"></span><pre class="copy-text"><code>   OUSQW2</code></pre></div>
 <ol>
 <li><b>完了</b>：入力欄が消えれば、入力済みです。<br />追加のトークンが10億トークンになっていることを念のため、確認してください。</li>
 </ol>
@@ -141,5 +141,15 @@ details.toggle>summary{cursor:pointer}
 <hr>
 <div class="callout gray_bg"><div class="callout-body"><p>分からないことがあれば、Ryotaまで聞いてください。<br />このページは2026年10月25日に作成しました。</p></div></div>
 </main>
+<script>
+async function copyPre(btn){
+  const text=btn.parentElement.querySelector('pre').textContent;
+  const done=btn.parentElement.querySelector('.copy-done');
+  try{ await navigator.clipboard.writeText(text); }
+  catch(e){ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,text.length); try{document.execCommand('copy');}catch(_){} document.body.removeChild(ta); }
+  done.textContent='コピーしました'; btn.textContent='コピーしました ✓';
+  setTimeout(()=>{done.textContent='';btn.textContent='📋 コピーする';},2500);
+}
+</script>
 </body>
 </html>

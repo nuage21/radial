@@ -135,7 +135,7 @@ details.toggle>summary{cursor:pointer}
 <p>エントリーフォームはこちら：<br /><a href="https://www.smbc.co.jp/kojin/redirect/referral04/index.html" target="_blank" rel="noopener">https://www.smbc.co.jp/kojin/redirect/referral04/index.html</a></p>
 <p>Oliveアカウント紹介プログラムについて詳しく<br /><a href="https://www.smbc.co.jp/kojin/redirect/referral/entry04/index.html" target="_blank" rel="noopener">https://www.smbc.co.jp/kojin/redirect/referral/entry04/index.html</a></p>
 <div class="callout gray_bg"><span class="callout-icon">💡</span><div class="callout-body"><p>紹介コード</p></div></div>
-<pre><code>FF28039-0234437</code></pre>
+<div class="copy-box"><button class="copy-btn" type="button" onclick="copyPre(this)">📋 コピーする</button><span class="copy-done" role="status"></span><pre class="copy-text"><code>FF28039-0234437</code></pre></div>
 <hr>
 <ul>
 <li><a href="https://www.smbc.co.jp/kojin/olive/index.html" target="_blank" rel="noopener">【公式】Olive｜ 使えば使うほどお得な金融サービス：三井住友銀行</a></li>
@@ -143,5 +143,15 @@ details.toggle>summary{cursor:pointer}
 </ul>
 <hr>
 </main>
+<script>
+async function copyPre(btn){
+  const text=btn.parentElement.querySelector('pre').textContent;
+  const done=btn.parentElement.querySelector('.copy-done');
+  try{ await navigator.clipboard.writeText(text); }
+  catch(e){ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,text.length); try{document.execCommand('copy');}catch(_){} document.body.removeChild(ta); }
+  done.textContent='コピーしました'; btn.textContent='コピーしました ✓';
+  setTimeout(()=>{done.textContent='';btn.textContent='📋 コピーする';},2500);
+}
+</script>
 </body>
 </html>

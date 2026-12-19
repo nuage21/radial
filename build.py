@@ -204,7 +204,7 @@ def convert(body):
             while i < len(lines) and not lines[i].strip().startswith("```"):
                 buf.append(lines[i]); i += 1
             i += 1
-            out.append(f"<pre><code>{html.escape(chr(10).join(buf))}</code></pre>"); continue
+            out.append('<div class="copy-box"><button class="copy-btn" type="button" onclick="copyPre(this)">📋 コピーする</button><span class="copy-done" role="status"></span>' + f"<pre class=\"copy-text\"><code>{html.escape(chr(10).join(buf))}</code></pre></div>"); continue
         m = re.match(r'<h([123])(?: color="([^"]*)")?>', s)
         if m:
             close_list(); buf = []; i += 1
@@ -347,6 +347,16 @@ def page_html(p):
 {title_html}
 {body}
 </main>
+<script>
+async function copyPre(btn){{
+  const text=btn.parentElement.querySelector('pre').textContent;
+  const done=btn.parentElement.querySelector('.copy-done');
+  try{{ await navigator.clipboard.writeText(text); }}
+  catch(e){{ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,text.length); try{{document.execCommand('copy');}}catch(_){{}} document.body.removeChild(ta); }}
+  done.textContent='コピーしました'; btn.textContent='コピーしました ✓';
+  setTimeout(()=>{{done.textContent='';btn.textContent='📋 コピーする';}},2500);
+}}
+</script>
 </body>
 </html>
 """

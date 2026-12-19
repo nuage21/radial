@@ -295,5 +295,15 @@ async function copySchedule(btn){
 }
 </script>
 </main>
+<script>
+async function copyPre(btn){
+  const text=btn.parentElement.querySelector('pre').textContent;
+  const done=btn.parentElement.querySelector('.copy-done');
+  try{ await navigator.clipboard.writeText(text); }
+  catch(e){ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,text.length); try{document.execCommand('copy');}catch(_){} document.body.removeChild(ta); }
+  done.textContent='コピーしました'; btn.textContent='コピーしました ✓';
+  setTimeout(()=>{done.textContent='';btn.textContent='📋 コピーする';},2500);
+}
+</script>
 </body>
 </html>

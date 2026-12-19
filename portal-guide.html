@@ -128,12 +128,12 @@ details.toggle>summary{cursor:pointer}
 <h3>LINEでの報告文はボタンでコピーできます</h3>
 <p>「⏳ 確認待ち一覧」のすぐ下にあるオレンジ色の<b>「振込報告文をLINE用にコピー」</b>を押すと、報告用の文章がコピーされます。そのままLINEに貼り付けて送ってください。</p>
 <p>コピーされる文章の例:</p>
-<pre><code>⚫︎2/21 サンプルミーティング
+<div class="copy-box"><button class="copy-btn" type="button" onclick="copyPre(this)">📋 コピーする</button><span class="copy-done" role="status"></span><pre class="copy-text"><code>⚫︎2/21 サンプルミーティング
 ¥1,000
 
 合計¥1,000
 
-振込完了しましたので、ご確認ください。</code></pre>
+振込完了しましたので、ご確認ください。</code></pre></div>
 <div class="callout yellow_bg"><span class="callout-icon">⚠️</span><div class="callout-body"><p>送金報告はアプリから取り消せません。間違えて報告してしまった場合は、管理者に直接連絡してください。</p></div></div>
 <h3>期限のお知らせ</h3>
 <p>支払い期限が近づくと、画面上部と各項目に色つきのメッセージが出ます。</p>
@@ -243,5 +243,15 @@ details.toggle>summary{cursor:pointer}
 </tr>
 </table></div>
 </main>
+<script>
+async function copyPre(btn){
+  const text=btn.parentElement.querySelector('pre').textContent;
+  const done=btn.parentElement.querySelector('.copy-done');
+  try{ await navigator.clipboard.writeText(text); }
+  catch(e){ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,text.length); try{document.execCommand('copy');}catch(_){} document.body.removeChild(ta); }
+  done.textContent='コピーしました'; btn.textContent='コピーしました ✓';
+  setTimeout(()=>{done.textContent='';btn.textContent='📋 コピーする';},2500);
+}
+</script>
 </body>
 </html>

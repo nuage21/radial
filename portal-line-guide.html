@@ -94,7 +94,7 @@ details.toggle>summary{cursor:pointer}
 <p>LINEで受け取った文面は、自分のMuseに渡すと、予定のGoogleカレンダー登録や、支払期限のリマインドに使えます。<br />最初の1回だけ、下のプロンプトを自分のMuseの「メインチャット」に貼ってください。「Portal連携」という名前のサイドチャットが作られ、作業ができる状態になります。<br />その後は、LINEで受け取った文面を、サイドチャット「Portal連携」に貼るだけで大丈夫です。</p>
 <h3>セットアップ用プロンプト</h3>
 <p>（メインチャットに1回だけでOK）</p>
-<pre><code>「Portal連携」という名前のサイドチャットを作ってください。
+<div class="copy-box"><button class="copy-btn" type="button" onclick="copyPre(this)">📋 コピーする</button><span class="copy-done" role="status"></span><pre class="copy-text"><code>「Portal連携」という名前のサイドチャットを作ってください。
 そのサイドチャットでは、私が公式LINE「Portal」から届いた文面（「参加予定」と「支払い状況」）を貼るので、次のルールで処理してください。
 
 【参加予定の文面のとき】
@@ -112,7 +112,7 @@ details.toggle>summary{cursor:pointer}
 5. 以前に貼った支払い状況と比べて、支払期限が変わっている項目があれば、登録済みのリマインドも新しい期限に直してください。新しい文面に出てこなくなった項目は、リマインドを消してよいか確認してください。
 
 書かれていない情報は、勝手に決めず、私に確認してください。
-セットアップが終わったら、そのことをメインチャットで伝えてください。</code></pre>
+セットアップが終わったら、そのことをメインチャットで伝えてください。</code></pre></div>
 <h2 class="h-gray_bg">5. 困ったとき</h2>
 <ul>
 <li>確認コードのメールが届かない → 迷惑メールフォルダと、アドレスの綴りを確認してください</li>
@@ -121,5 +121,15 @@ details.toggle>summary{cursor:pointer}
 </ul>
 <p>※個人の情報は、1対1のトークでのみお返しします。グループトークではお答えしません。</p>
 </main>
+<script>
+async function copyPre(btn){
+  const text=btn.parentElement.querySelector('pre').textContent;
+  const done=btn.parentElement.querySelector('.copy-done');
+  try{ await navigator.clipboard.writeText(text); }
+  catch(e){ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,text.length); try{document.execCommand('copy');}catch(_){} document.body.removeChild(ta); }
+  done.textContent='コピーしました'; btn.textContent='コピーしました ✓';
+  setTimeout(()=>{done.textContent='';btn.textContent='📋 コピーする';},2500);
+}
+</script>
 </body>
 </html>
