@@ -303,6 +303,33 @@ def convert(body, toc=None):
         if m:
             if list_type != "ol": close_list(); out.append('<ol class="steps">'); list_type = "ol"
             out.append(f"<li>{inline(m.group(2))}</li>"); i += 1; continue
+        # 「① 見出し＋説明」が連続する説明は、1項目ごとのカードにする
+        # （画像の赤い丸番号と対応が分かるよう、番号は赤丸バッジにする）
+        m = re.match(r"<b>([①-⑩])\s*(.*?)</b>(?:<br\s*/?>\s*(.*))?$", s)
+        if m:
+            close_list()
+            num = "①②③④⑤⑥⑦⑧⑨⑩".index(m.group(1)) + 1
+            desc = (m.group(3) or "").strip()
+            body_html = f"<p>{inline(desc)}</p>" if desc else ""
+            i += 1
+            if not desc:
+                # 見出しだけの項目は、直後の箇条書きを説明としてカードへ入れる
+                j = i
+                while j < len(lines) and not lines[j].strip():
+                    j += 1
+                buf = []
+                while j < len(lines) and re.match(r"\s*-\s+", lines[j]):
+                    buf.append(lines[j]); j += 1
+                if buf:
+                    body_html = convert("\n".join(buf), toc)
+                    i = j
+            out.append(
+                f'<section class="num-card"><div class="num-head">'
+                f'<span class="num-badge">{num}</span>'
+                f'<h3 class="num-title">{inline(m.group(2).strip())}</h3></div>'
+                + (f'<div class="num-body">{body_html}</div>' if body_html else "")
+                + "</section>")
+            continue
         close_list()
         if s.startswith("<b>Q."):
             qa = re.split(r"<br\s*/?>", s)
@@ -376,6 +403,13 @@ details.toggle>summary{cursor:pointer}
 .def-card{background:#222;border:1px solid #333;border-left:5px solid #333333;border-radius:12px;padding:14px 16px;margin:10px 0}
 .def-term{margin:0 0 6px;font-size:20px;color:#fff}
 .def-card p{margin:4px 0;color:#e6e6e6}
+.num-card{background:#252525;border:1px solid #333;border-radius:12px;padding:12px 14px;margin:10px 0}
+.num-head{display:flex;align-items:center;gap:10px}
+.num-badge{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:#d81f3e;color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.num-title{margin:0;font-size:17px;color:#fff}
+.num-body{margin-top:6px}
+.num-body p{margin:4px 0}
+.num-body ul{margin:4px 0}
 .faq-card{background:#222;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:10px 0}
 .faq-q{margin:0 0 6px;color:#fff}.faq-a{margin:0}
 ol.steps{list-style:none;counter-reset:step;padding-left:0}
