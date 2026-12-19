@@ -45,6 +45,7 @@ table.wide-first td:first-child{width:75%}
 .callout.short-steps ol.steps>li{padding-left:42px}
 .callout.short-steps ol.steps>li::before{left:8px}
 td small{font-size:13px;color:#9b9b9b;font-weight:400}
+.nowrap{white-space:nowrap}
 td{border:1px solid #2f2f2f;padding:8px 12px;vertical-align:top}
 tr:first-child td{background:#252525;font-weight:600}
 .c-orange{color:#ffa344}
@@ -66,6 +67,13 @@ details.toggle>summary{cursor:pointer}
 .def-card{background:#222;border:1px solid #333;border-left:5px solid #333333;border-radius:12px;padding:14px 16px;margin:10px 0}
 .def-term{margin:0 0 6px;font-size:20px;color:#fff}
 .def-card p{margin:4px 0;color:#e6e6e6}
+.num-card{background:#252525;border:1px solid #333;border-radius:12px;padding:12px 14px;margin:10px 0}
+.num-head{display:flex;align-items:center;gap:10px}
+.num-badge{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:#d81f3e;color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.num-title{margin:0;font-size:17px;color:#fff}
+.num-body{margin-top:6px}
+.num-body p{margin:4px 0}
+.num-body ul{margin:4px 0}
 .faq-card{background:#222;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:10px 0}
 .faq-q{margin:0 0 6px;color:#fff}.faq-a{margin:0}
 ol.steps{list-style:none;counter-reset:step;padding-left:0}
@@ -279,16 +287,16 @@ details.toggle>summary{font-size:17px;font-weight:600;margin:6px 0;cursor:pointe
 <td>対処</td>
 </tr>
 <tr>
-<td>「名簿にあなたのメールアドレスが見つかりません」</td>
+<td>名簿にあなたのメールアドレスが見つかりません</td>
 <td>別のGoogleアカウントでログインしている可能性があります。アカウントを切り替えてください。それでも出る場合は管理者へ連絡してください</td>
 </tr>
 <tr>
-<td>「現在別のユーザーが処理中です」</td>
+<td>現在別のユーザーが処理中です</td>
 <td>他の人が同時に送信しています。少し待ってから、もう一度押してください</td>
 </tr>
 <tr>
 <td>エラー画面が出た</td>
-<td>「再読み込みする」を押してください</td>
+<td><span class="nowrap">「再読み込みする」</span>を押してください</td>
 </tr>
 <tr>
 <td>金額が思っていたものと違う</td>

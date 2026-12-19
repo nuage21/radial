@@ -94,6 +94,7 @@ def inline(text):
     def keep(m):
         stash.append(m.group(0) if hasattr(m, "group") else m); return f"\x00{len(stash)-1}\x00"
     text = re.sub(r"</?(?:b|code|small|br\s*/?)>", keep, text)
+    text = re.sub(r'<span class="nowrap">|</span>', keep, text) if 'class="nowrap"' in text else text
     text = re.sub(r'<span color="(\w+)">', lambda m: keep(f'<span class="c-{m.group(1)}">'), text)
     text = text.replace("</span>", keep("</span>")) if "</span>" in text else text
     # mention / notionリンク
@@ -185,6 +186,10 @@ def convert(body, toc=None):
                               '<b>未払い・振込合計</b><br /><small>黄色の大きい数字</small>')
             tbl = tbl.replace('（見学0円）', '<br /><small>見学0円</small>')
             tbl = tbl.replace('（アフターのみ0円）', '<br /><small>アフターのみ0円</small>')
+            # セル全体を囲む「」は、開き括弧だけが折り返すため外す
+            tbl = re.sub(r"<td>\s*「([^<]*)」\s*</td>", r"<td>\1</td>", tbl)
+            # 短い引用は括弧と離れないようにする
+            tbl = re.sub(r"「([^<]{1,12})」", r'<span class="nowrap">「\1」</span>', tbl)
             tbl = re.sub(r"<td>(.*?)</td>", lambda mm: f"<td>{inline(mm.group(1).strip())}</td>", tbl, flags=re.S)
             out.append(tbl); continue
         if s == "<quote>":
@@ -382,6 +387,7 @@ table.wide-first td:first-child{width:75%}
 .callout.short-steps ol.steps>li{padding-left:42px}
 .callout.short-steps ol.steps>li::before{left:8px}
 td small{font-size:13px;color:#9b9b9b;font-weight:400}
+.nowrap{white-space:nowrap}
 td{border:1px solid #2f2f2f;padding:8px 12px;vertical-align:top}
 tr:first-child td{background:#252525;font-weight:600}
 .c-orange{color:#ffa344}
