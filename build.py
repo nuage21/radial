@@ -68,7 +68,7 @@ BOOKMARK_LABELS = [
     ("drive.google.com/drive/folders/15inuGKFd2X_-sZwJN8tolsG6i6ucLHTT", "上原さんミーティング（Google Drive）"),
     ("drive.google.com/drive/folders/1-SG8IGilgnDNhKpKGhF61aRSKGKaqxK4", "レシピ（Google Drive）"),
     ("drive.google.com/drive/folders", "Google Drive フォルダ"),
-    ("docs.google.com/presentation", "解説集スライド（Googleスライド）"),
+    ("docs.google.com/presentation", "マーケティングプランの細かい話（Googleスライド）"),
     ("drive.google.com/file", "Google Drive ファイル"),
     ("claude.ai/artifact", "タイマー"),
     ("boozeuporder.netlify.app", "BOOZE UP BAR 注文ページ"),
@@ -118,7 +118,7 @@ def bookmark_html(url):
         return f'<a class="page-link" href="{href}"><span class="page-icon">📄</span>{html.escape(title_by_id[notion_id(url)])}</a>'
     host = urlparse(url).netloc
     return (f'<a class="bookmark" href="{html.escape(url)}" target="_blank" rel="noopener">'
-            f'<span class="bm-title">{html.escape(bookmark_label(url))}</span>'
+            f'<span class="bm-title">{html.escape(bookmark_label(url)).replace("（", "<br>（", 1)}</span>'
             f'<span class="bm-url">{html.escape(host)}</span></a>')
 
 CURRENT_SLUG = ""
