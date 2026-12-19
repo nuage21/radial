@@ -229,7 +229,7 @@ CSS = """
 *{box-sizing:border-box}
 body{margin:0;background:#191919;color:#d4d4d4;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.65;font-size:16px}
 main{max-width:720px;margin:0 auto;padding:48px 24px 96px}
-.breadcrumb{font-size:14px;color:#9b9b9b;margin-bottom:24px}
+.breadcrumb{position:sticky;top:0;z-index:10;background:#191919;font-size:14px;color:#9b9b9b;margin:-24px -24px 24px;padding:14px 24px;border-bottom:1px solid #2f2f2f}
 .breadcrumb a{color:#9b9b9b;text-decoration:none}
 .breadcrumb a:hover{background:#2c2c2c;border-radius:4px}
 h1.page-title{font-size:40px;font-weight:700;line-height:1.2;margin:0 0 28px}
