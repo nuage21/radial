@@ -321,8 +321,8 @@ a{color:#d4d4d4}
 .callout{display:flex;gap:10px;background:#252525;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:14px 0 10px}
 h1.page-title + .callout{margin-top:10px}
 .callout.ev-card{margin:6px 0}
-.callout.blue_bg{background:#252525}.callout.orange_bg{background:#36291f}
-.callout.red_bg{background:#3a2323}.callout.yellow_bg{background:#37301c}
+.callout.blue_bg{background:#252525}.callout.orange_bg{background:#252525}
+.callout.red_bg{background:#252525}.callout.yellow_bg{background:#252525}
 .callout-icon{font-size:18px;line-height:1.5}
 .callout-body{flex:1;min-width:0}.callout-body h2{margin:0;font-size:20px}
 .callout-body p:first-child{margin-top:0}.callout-body p:last-child{margin-bottom:0}
