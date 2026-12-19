@@ -123,12 +123,17 @@ def bookmark_html(url):
 
 CURRENT_SLUG = ""
 _heading_n = 0
-def convert(body):
+def toc_anchor(title):
+    return "sec-" + re.sub(r"[^0-9A-Za-z\u3040-\u30ff\u4e00-\u9fff]+", "-", title).strip("-")
+
+def make_toc(body):
+    return [(toc_anchor(t), t) for t in re.findall(r"^##\s+(.+)$", body, flags=re.M)]
+
+def convert(body, toc=None):
     body = body.replace("Muse活用ガイド｜はじめ方・紹介コード・使い方まとめ", "Muse活用ガイド")
     body = body.replace("\\.", ".")
     body = re.sub(r'<bookmark source="(https://line\.me/[^"]+)">\s*([^<]+?)\s*</bookmark>',
                   r'<a class="line-btn" href="\1" target="_blank" rel="noopener">\2</a>', body)
-    body = body.replace("</image>", "")
     lines = body.split("\n")
     out, i, list_type = [], 0, None
     def close_list():
@@ -148,7 +153,7 @@ def convert(body):
             while i < len(lines) and lines[i].strip() != "</callout>":
                 buf.append(lines[i]); i += 1
             i += 1
-            inner = convert("\n".join(buf))
+            inner = convert("\n".join(buf), toc)
             icon = f'<span class="callout-icon">{m.group(1)}</span>' if m.group(1) else ""
             out.append(f'<div class="callout {m.group(2) or ""}">{icon}<div class="callout-body">{inner}</div></div>')
             continue
@@ -157,9 +162,11 @@ def convert(body):
             while i < len(lines) and lines[i].strip() != "</toggle>":
                 buf.append(lines[i]); i += 1
             i += 1
-            out.append(f'<details class="toggle">{convert(chr(10).join(buf))}</details>')
+            while buf and not buf[0].strip(): buf.pop(0)
+            summary = inline(buf.pop(0).strip()) if buf else ""
+            out.append(f'<details class="toggle"><summary>{summary}</summary>{convert(chr(10).join(buf), toc)}</details>')
             continue
-        if s.startswith("<table"):
+        if s.startswith("<table>") or s.startswith("<table "):
             close_list(); buf = [line]; i += 1
             while i < len(lines) and "</table>" not in lines[i]:
                 buf.append(lines[i]); i += 1
@@ -175,7 +182,34 @@ def convert(body):
             while i < len(lines) and lines[i].strip() != "</quote>":
                 buf.append(lines[i]); i += 1
             i += 1
-            out.append(f"<blockquote>{convert(chr(10).join(buf))}</blockquote>"); continue
+            out.append(f"<blockquote>{convert(chr(10).join(buf), toc)}</blockquote>"); continue
+        if s == "<columns>":
+            close_list(); cols = []; i += 1
+            while i < len(lines) and lines[i].strip() != "</columns>":
+                cm = re.match(r'<column ratio="(\d+)">', lines[i].strip())
+                if cm:
+                    ratio = cm.group(1); buf = []; i += 1
+                    while i < len(lines) and lines[i].strip() != "</column>":
+                        buf.append(lines[i]); i += 1
+                    i += 1
+                    cols.append(f'<div class="column" style="flex:{ratio} 1 0">{convert(chr(10).join(buf), toc)}</div>')
+                else:
+                    i += 1
+            i += 1
+            out.append(f'<div class="columns">{"".join(cols)}</div>'); continue
+        if s == "<table-of-contents />":
+            close_list(); i += 1
+            if toc:
+                items = "".join(f'<li><a href="#{a}">{html.escape(t)}</a></li>' for a, t in toc)
+                out.append(f'<ul class="toc-manual">{items}</ul>')
+            continue
+        m = re.match(r'<p color="(\w+)">', s)
+        if m:
+            close_list(); buf = []; i += 1
+            while i < len(lines) and lines[i].strip() != "</p>":
+                buf.append(lines[i].strip()); i += 1
+            i += 1
+            out.append(f'<p class="p-{m.group(1)}">{inline(" ".join(buf))}</p>'); continue
         m = re.match(r'<page url="([^"]+)">', s)
         if m:
             close_list(); buf = []; i += 1
@@ -197,10 +231,18 @@ def convert(body):
             close_list()
             ref = m.group(1).replace("&amp;", "&")
             fn = image_map.get(ref)
+            caption = ""
+            if not s.endswith("/>"):
+                buf = []; i += 1
+                while i < len(lines) and lines[i].strip() != "</image>":
+                    buf.append(lines[i].strip()); i += 1
+                caption = " ".join([b for b in buf if b])
             if fn:
-                img = f'<img class="page-img" src="{image_data_uri(fn)}" alt="" loading="lazy">'
+                img = f'<img class="page-img" src="{image_data_uri(fn)}" alt="{html.escape(caption)}" loading="lazy">'
                 if CURRENT_SLUG in ("initial-setup", "initial-setup-missed"):
                     img = f'<figure class="step-fig">{img}</figure>'
+                elif caption:
+                    img = f'<figure class="page-fig">{img}<figcaption>{inline(caption)}</figcaption></figure>'
                 out.append(img)
             else:
                 out.append('<p class="missing-img">（画像を移行できませんでした）</p>')
@@ -226,7 +268,8 @@ def convert(body):
         if m:
             close_list(); lv = len(m.group(1))
             globals().__setitem__("_heading_n", _heading_n + 1)
-            out.append(f'<h{lv} id="sec-{_heading_n}">{inline(m.group(2))}</h{lv}>'); i += 1; continue
+            hid = toc_anchor(m.group(2)) if (toc is not None and lv == 2) else f"sec-{_heading_n}"
+            out.append(f'<h{lv} id="{hid}">{inline(m.group(2))}</h{lv}>'); i += 1; continue
         if s == "---":
             close_list(); out.append("<hr>"); i += 1; continue
         m = re.match(r"(\s*)-\s+(.*)", line)
@@ -355,6 +398,13 @@ body.page-index ul.plain-list>li{margin:3px 0;color:#d4d4d4;font-size:16px;font-
 body.page-index .mention{display:inline;background:transparent;border:none;border-bottom:none;border-radius:0;padding:0;margin:0;color:#d4d4d4;font-weight:400}
 body.page-index .mention:hover{background:transparent}
 body.page-index .line-btn{margin:12px 0;border-radius:10px}
+.columns{display:flex;gap:24px;margin:10px 0}.column{min-width:0}
+.page-fig{margin:10px 0}.page-fig figcaption{font-size:13px;color:#9b9b9b;margin-top:4px}
+.p-gray_bg{background:#2c2c2c;border-radius:6px;padding:6px 12px;font-weight:600}
+.callout.gray_bg{background:#252525}
+ul.toc-manual{list-style:none;padding-left:4px}ul.toc-manual a{text-decoration:none}ul.toc-manual a:hover{text-decoration:underline}
+details.toggle>summary{font-size:17px;font-weight:600;margin:6px 0;cursor:pointer}
+@media(max-width:600px){.columns{flex-direction:column;gap:0}}
 @media(max-width:600px){body.page-index main{padding-top:32px}}
 @media(max-width:600px){table{font-size:14px}td{padding:8px}main{padding:32px 18px 72px}.breadcrumb{margin:-8px -18px 24px;padding:12px 18px}h1.page-title{font-size:28px}}
 """
@@ -402,7 +452,7 @@ def render_mtg():
 def page_html(p):
     global CURRENT_SLUG, _heading_n
     CURRENT_SLUG = p["slug"]; _heading_n = 0
-    body = render_mtg() if p["slug"] == "mtg-schedule" else convert(p["body"])
+    body = render_mtg() if p["slug"] == "mtg-schedule" else convert(p["body"], make_toc(p["body"]) if p["slug"] in ("salon-manual", "event-fee") else None)
     if p["slug"] in ("portal-guide", "portal-line-guide", "muse-guide", "pin-level", "meeting-guide", "glossary", "olive"):
         heads = re.findall(r'<h([12]) id="(sec-\d+)"[^>]*>(.*?)</h\1>', body)
         heads = [(i, re.sub(r"<[^>]+>", "", t).strip()) for _, i, t in heads]
@@ -411,7 +461,7 @@ def page_html(p):
                 f'<a href="#{i}">{html.escape(t)}</a>' for i, t in heads) + "</div></nav>"
             body = toc + "\n" + body
     crumb_title = "Muse活用ガイド" if p["slug"] == "muse-guide" else p["title"]
-    crumb = "" if p["slug"] in ("index", "olive") else '<nav class="breadcrumb"><a href="index.html">RADIAL</a> / ' + html.escape(crumb_title) + "</nav>"
+    crumb = "" if p["slug"] in ("index", "olive", "salon-manual", "event-fee") else '<nav class="breadcrumb"><a href="index.html">RADIAL</a> / ' + html.escape(crumb_title) + "</nav>"
     if p["slug"] == "muse-guide":
         title_html = '<h1 class="page-title">Muse活用ガイド</h1><p class="page-subtitle">はじめ方・紹介コード・使い方まとめ</p>'
     else:
