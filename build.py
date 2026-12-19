@@ -93,7 +93,7 @@ def inline(text):
     stash = []
     def keep(m):
         stash.append(m.group(0) if hasattr(m, "group") else m); return f"\x00{len(stash)-1}\x00"
-    text = re.sub(r"</?(?:b|code|br\s*/?)>", keep, text)
+    text = re.sub(r"</?(?:b|code|small|br\s*/?)>", keep, text)
     text = re.sub(r'<span color="(\w+)">', lambda m: keep(f'<span class="c-{m.group(1)}">'), text)
     text = text.replace("</span>", keep("</span>")) if "</span>" in text else text
     # mention / notionリンク
@@ -180,6 +180,11 @@ def convert(body, toc=None):
             tbl = re.sub(r'<table[^>]*>', f'<div class="table-wrap"><table{tbl_cls}>', tbl)
             tbl = tbl.replace("</table>", "</table></div>")
             tbl = re.sub(r"<colgroup>.*?</colgroup>", "", tbl, flags=re.S)
+            # 括弧だけが折り返す表セルは、括弧を外して小さい添え書きにする
+            tbl = tbl.replace('<b>未払い・振込合計<br /></b>（黄色の大きい数字）',
+                              '<b>未払い・振込合計</b><br /><small>黄色の大きい数字</small>')
+            tbl = tbl.replace('（見学0円）', '<br /><small>見学0円</small>')
+            tbl = tbl.replace('（アフターのみ0円）', '<br /><small>アフターのみ0円</small>')
             tbl = re.sub(r"<td>(.*?)</td>", lambda mm: f"<td>{inline(mm.group(1).strip())}</td>", tbl, flags=re.S)
             out.append(tbl); continue
         if s == "<quote>":
@@ -349,6 +354,7 @@ td:first-child{width:34%;word-break:keep-all;overflow-wrap:anywhere}
 table.wide-first td:first-child{width:75%}
 .callout.short-steps ol.steps>li{padding-left:42px}
 .callout.short-steps ol.steps>li::before{left:8px}
+td small{font-size:13px;color:#9b9b9b;font-weight:400}
 td{border:1px solid #2f2f2f;padding:8px 12px;vertical-align:top}
 tr:first-child td{background:#252525;font-weight:600}
 .c-orange{color:#ffa344}
