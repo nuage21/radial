@@ -41,6 +41,11 @@ blockquote{border-left:3px solid #d4d4d4;margin:12px 0;padding:2px 0 2px 16px}
 .table-wrap{overflow-x:auto;margin:12px 0}
 table{border-collapse:collapse;width:100%;font-size:15px;table-layout:fixed}
 td:first-child{width:34%;word-break:keep-all;overflow-wrap:anywhere}
+table.wide-first td:first-child{width:75%}
+.callout.short-steps ol.steps>li{padding-left:42px}
+.callout.short-steps ol.steps>li::before{left:8px}
+td small{font-size:13px;color:#9b9b9b;font-weight:400}
+.nowrap{white-space:nowrap}
 td{border:1px solid #2f2f2f;padding:8px 12px;vertical-align:top}
 tr:first-child td{background:#252525;font-weight:600}
 .c-orange{color:#ffa344}
@@ -62,6 +67,13 @@ details.toggle>summary{cursor:pointer}
 .def-card{background:#222;border:1px solid #333;border-left:5px solid #333333;border-radius:12px;padding:14px 16px;margin:10px 0}
 .def-term{margin:0 0 6px;font-size:20px;color:#fff}
 .def-card p{margin:4px 0;color:#e6e6e6}
+.num-card{background:#252525;border:1px solid #333;border-radius:12px;padding:12px 14px;margin:10px 0}
+.num-head{display:flex;align-items:center;gap:10px}
+.num-badge{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:#d81f3e;color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.num-title{margin:0;font-size:17px;color:#fff}
+.num-body{margin-top:6px}
+.num-body p{margin:4px 0}
+.num-body ul{margin:4px 0}
 .faq-card{background:#222;border:1px solid #333;border-radius:12px;padding:14px 16px;margin:10px 0}
 .faq-q{margin:0 0 6px;color:#fff}.faq-a{margin:0}
 ol.steps{list-style:none;counter-reset:step;padding-left:0}
@@ -116,8 +128,6 @@ details.toggle>summary{font-size:17px;font-weight:600;margin:6px 0;cursor:pointe
 <div class="callout blue_bg"><span class="callout-icon">🏠</span><div class="callout-body"><p><b>MASMEDIA ROOM</b> ｜ 月額 1,000円</p></div></div>
 <a class="bookmark" href="https://www.masmedia.co.jp/" target="_blank" rel="noopener"><span class="bm-title">MASMEDIA ROOM</span><span class="bm-url">www.masmedia.co.jp</span></a>
 <h2 class="h-blue">12月</h2>
-<div class="callout ev-card orange_bg"><span class="callout-icon">🏆</span><div class="callout-body"><p><b>12/20(日)　11:00〜16:00</b></p><p><b>神戸クリスマスラリー</b></p><p>📍 神戸国際展示場</p><p>💴 6,500円</p></div></div>
-<div class="callout ev-card orange_bg"><span class="callout-icon">🏆</span><div class="callout-body"><p><b>12/20(日)　18:00〜23:00</b></p><p><b>神戸クリスマスパーティ</b></p><p>📍 神戸国際展示場</p><p>💴 ビュッフェ 20,000円 ／ コース 29,000円</p></div></div>
 <div class="callout ev-card gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>12/23(水)　20:00〜22:00</b></p><p><b>マスメディア アチーブメントパーティー2026 ダイジェスト映像</b></p><p>📍 MASMEDIA ROOM</p></div></div>
 <div class="callout ev-card gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>12/24(木)　19:30〜20:30</b></p><p><b>LSC 増田浩一</b></p><p>👤 増田浩一</p><p>📍 アムウェイプラザ大阪</p><p>💴 500円</p></div></div>
 <div class="callout ev-card gray_bg"><span class="callout-icon">🗓️</span><div class="callout-body"><p><b>12/26(土)　19:30〜21:00</b></p><p><b>合同ホームMTG</b></p><p>📍 アムウェイプラザ大阪</p><p>💴 現地 1,000円 ／ Zoom 500円</p></div></div>
@@ -158,16 +168,6 @@ details.toggle>summary{font-size:17px;font-weight:600;margin:6px 0;cursor:pointe
 　 月額 1,000円
 
 ▼ 12月
-━━━━━━━━━━━━
-🏆 12/20(日) 11:00〜16:00
-神戸クリスマスラリー
-📍 神戸国際展示場
-💴 6,500円
-━━━━━━━━━━━━
-🏆 12/20(日) 18:00〜23:00
-神戸クリスマスパーティ
-📍 神戸国際展示場
-💴 ビュッフェ 20,000円 / コース 29,000円
 ━━━━━━━━━━━━
 12/23(水) 20:00〜22:00
 マスメディア アチーブメントパーティー2026 ダイジェスト映像
