@@ -1,549 +1,549 @@
 {
- "title": "MTGスケジュール",
- "intro_body": "<callout icon=\"🏠\" color=\"blue_bg\">\n<b>MASMEDIA ROOM</b> ｜ 月額 1,000円\n</callout>\n\n<bookmark source=\"https://www.masmedia.co.jp/\" />",
- "months": [
-  {
-   "label": "12月",
-   "year": 2026,
-   "month": 12,
-   "events": [
+  "title": "MTGスケジュール",
+  "intro_body": "<callout icon=\"🏠\" color=\"blue_bg\">\n<b>MASMEDIA ROOM</b> ｜ 月額 1,000円\n</callout>\n\n<bookmark source=\"https://www.masmedia.co.jp/\" />",
+  "months": [
     {
-     "date": "2026-12-23",
-     "weekday": "水",
-     "start": "20:00",
-     "end": "22:00",
-     "title": "マスメディア アチーブメントパーティー2026 ダイジェスト映像",
-     "venue": "MASMEDIA ROOM",
-     "speaker": null,
-     "fee": null,
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "12/23(水)　20:00〜22:00",
-     "detail_lines": [
-      "📍 MASMEDIA ROOM"
-     ]
+      "label": "12月",
+      "year": 2026,
+      "month": 12,
+      "events": [
+        {
+          "date": "2026-12-23",
+          "weekday": "水",
+          "start": "20:00",
+          "end": "21:00",
+          "title": "マスメディア アチーブメントパーティー2026 ダイジェスト映像",
+          "venue": "MASMEDIA ROOM",
+          "speaker": null,
+          "fee": null,
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "12/23(水)　20:00〜21:00",
+          "detail_lines": [
+            "📍 MASMEDIA ROOM"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "木",
+          "start": "19:30",
+          "end": "20:30",
+          "title": "LSC 増田浩一",
+          "venue": "アムウェイプラザ大阪",
+          "speaker": "増田浩一",
+          "fee": "500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "12/24(木)　19:30〜20:30",
+          "detail_lines": [
+            "👤 増田浩一",
+            "📍 アムウェイプラザ大阪",
+            "💴 500円"
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "weekday": "土",
+          "start": "19:30",
+          "end": "21:00",
+          "title": "合同ホームMTG",
+          "venue": "アムウェイプラザ大阪",
+          "speaker": null,
+          "fee": "現地 1,000円 ／ Zoom 500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "12/26(土)　19:30〜21:00",
+          "detail_lines": [
+            "📍 アムウェイプラザ大阪",
+            "💴 現地 1,000円 ／ Zoom 500円"
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "weekday": "日",
+          "start": "21:00",
+          "end": "23:00",
+          "title": "CRESCENT月初",
+          "venue": "GAR HAUS",
+          "speaker": null,
+          "fee": "現地 1,000円 ／ Zoom 500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "12/27(日)　21:00〜23:00",
+          "detail_lines": [
+            "📍 GAR HAUS",
+            "💴 現地 1,000円 ／ Zoom 500円"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "weekday": "月",
+          "start": "19:30",
+          "end": "22:00",
+          "title": "Diamond Project",
+          "venue": null,
+          "speaker": "佐藤豪祐",
+          "fee": "500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "12/28(月)　19:30〜22:00",
+          "detail_lines": [
+            "👤 佐藤豪祐",
+            "💴 500円"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "weekday": "水",
+          "start": "20:00",
+          "end": "22:00",
+          "title": "LSC",
+          "venue": "MASMEDIA ROOM",
+          "speaker": "増田浩一",
+          "fee": null,
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "12/30(水)　20:00〜22:00",
+          "detail_lines": [
+            "👤 増田浩一",
+            "📍 MASMEDIA ROOM"
+          ]
+        }
+      ]
     },
     {
-     "date": "2026-12-24",
-     "weekday": "木",
-     "start": "19:30",
-     "end": "20:30",
-     "title": "LSC 増田浩一",
-     "venue": "アムウェイプラザ大阪",
-     "speaker": "増田浩一",
-     "fee": "500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "12/24(木)　19:30〜20:30",
-     "detail_lines": [
-      "👤 増田浩一",
-      "📍 アムウェイプラザ大阪",
-      "💴 500円"
-     ]
+      "label": "2027年1月",
+      "year": 2027,
+      "month": 1,
+      "events": [
+        {
+          "date": "2027-01-03",
+          "weekday": "日",
+          "start": "12:30",
+          "end": "16:30",
+          "title": "MASMEDIA New year MTG",
+          "venue": "みやこめっせ3F",
+          "speaker": null,
+          "fee": "5,000円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "1/3(日)　12:30〜16:30",
+          "detail_lines": [
+            "📍 みやこめっせ3F",
+            "💴 5,000円"
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "weekday": "日",
+          "start": "19:30",
+          "end": "22:00",
+          "title": "MAKIKO MASUDA 50th Birthday Party",
+          "venue": "ハイアット リージェンシー 京都",
+          "speaker": null,
+          "fee": "10,000円（軽食付き）",
+          "notes": [
+            "👔 ドレスコード：カジュアル（ハイアットに相応しい服装で）"
+          ],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "1/3(日)　19:30〜22:00",
+          "detail_lines": [
+            "📍 ハイアット リージェンシー 京都",
+            "👔 ドレスコード：カジュアル（ハイアットに相応しい服装で）",
+            "💴 10,000円（軽食付き）"
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "weekday": "金",
+          "start": "19:30",
+          "end": "20:30",
+          "title": "OM 増田浩一",
+          "venue": "アムウェイプラザ大阪",
+          "speaker": "増田浩一",
+          "fee": "500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "1/8(金)　19:30〜20:30",
+          "detail_lines": [
+            "👤 増田浩一",
+            "📍 アムウェイプラザ大阪",
+            "💴 500円"
+          ]
+        },
+        {
+          "date": "2027-01-12",
+          "weekday": "火",
+          "start": "19:30",
+          "end": "20:30",
+          "title": "LSC 増田浩一",
+          "venue": "アムウェイプラザ大阪",
+          "speaker": "増田浩一",
+          "fee": "500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "1/12(火)　19:30〜20:30",
+          "detail_lines": [
+            "👤 増田浩一",
+            "📍 アムウェイプラザ大阪",
+            "💴 500円"
+          ]
+        },
+        {
+          "date": "2027-01-14",
+          "weekday": "木",
+          "start": null,
+          "end": null,
+          "title": "大阪Heckel MTG",
+          "venue": "グランキューブ大阪5階メインホール",
+          "speaker": null,
+          "fee": "各 2,500円",
+          "notes": [
+            "🕒 1部 15:30〜17:30",
+            "🕒 2部 18:30〜20:30"
+          ],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "1/14(木)",
+          "detail_lines": [
+            "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
+            "📍 グランキューブ大阪5階メインホール",
+            "💴 各 2,500円"
+          ]
+        },
+        {
+          "date": "2027-01-15",
+          "weekday": "金",
+          "start": "20:00",
+          "end": "21:00",
+          "title": "CRESCENTプロダクツ",
+          "venue": "GAR HAUS",
+          "speaker": "宅間広記",
+          "fee": "現地 1,000円 ／ Zoom 500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "1/15(金)　20:00〜21:00",
+          "detail_lines": [
+            "👤 宅間広記",
+            "📍 GAR HAUS",
+            "💴 現地 1,000円 ／ Zoom 500円"
+          ]
+        },
+        {
+          "date": "2027-01-21",
+          "weekday": "木",
+          "start": "20:00",
+          "end": "22:00",
+          "title": "名古屋LSC",
+          "venue": "アムウェイプラザ名古屋",
+          "speaker": null,
+          "fee": "現地 1,000円 ／ Zoom 500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "1/21(木)　20:00〜22:00",
+          "detail_lines": [
+            "📍 アムウェイプラザ名古屋",
+            "💴 現地 1,000円 ／ Zoom 500円"
+          ]
+        },
+        {
+          "date": "2027-01-28",
+          "weekday": "木",
+          "start": "19:30",
+          "end": "22:00",
+          "title": "Diamond Project",
+          "venue": null,
+          "speaker": "岡田豊",
+          "fee": "500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "1/28(木)　19:30〜22:00",
+          "detail_lines": [
+            "👤 岡田豊",
+            "💴 500円"
+          ]
+        },
+        {
+          "date": "2027-01-31",
+          "weekday": "日",
+          "start": "20:00",
+          "end": "22:00",
+          "title": "CRESCENT月初",
+          "venue": "GAR HAUS",
+          "speaker": null,
+          "fee": "現地 1,000円 ／ Zoom 500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "1/31(日)　20:00〜22:00",
+          "detail_lines": [
+            "📍 GAR HAUS",
+            "💴 現地 1,000円 ／ Zoom 500円"
+          ]
+        }
+      ]
     },
     {
-     "date": "2026-12-26",
-     "weekday": "土",
-     "start": "19:30",
-     "end": "21:00",
-     "title": "合同ホームMTG",
-     "venue": "アムウェイプラザ大阪",
-     "speaker": null,
-     "fee": "現地 1,000円 ／ Zoom 500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "12/26(土)　19:30〜21:00",
-     "detail_lines": [
-      "📍 アムウェイプラザ大阪",
-      "💴 現地 1,000円 ／ Zoom 500円"
-     ]
+      "label": "2027年2月",
+      "year": 2027,
+      "month": 2,
+      "events": [
+        {
+          "date": "2027-02-08",
+          "weekday": "月",
+          "start": null,
+          "end": null,
+          "title": "大阪Heckel MTG",
+          "venue": "グランキューブ大阪5階メインホール",
+          "speaker": null,
+          "fee": "各 2,500円",
+          "notes": [
+            "🕒 1部 15:30〜17:30",
+            "🕒 2部 18:30〜20:30"
+          ],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "2/8(月)",
+          "detail_lines": [
+            "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
+            "📍 グランキューブ大阪5階メインホール",
+            "💴 各 2,500円"
+          ]
+        },
+        {
+          "date": "2027-02-10",
+          "weekday": "水",
+          "start": "20:00",
+          "end": "22:00",
+          "title": "OMアムプラ",
+          "venue": "アムウェイプラザ大阪",
+          "speaker": null,
+          "fee": "現地 1,000円 ／ Zoom 500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "2/10(水)　20:00〜22:00",
+          "detail_lines": [
+            "📍 アムウェイプラザ大阪",
+            "💴 現地 1,000円 ／ Zoom 500円"
+          ]
+        },
+        {
+          "date": "2027-02-21",
+          "weekday": "日",
+          "start": "19:00",
+          "end": "21:00",
+          "title": "夜のマスメディアMTG",
+          "venue": null,
+          "speaker": "本間愛",
+          "fee": null,
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "2/21(日)　19:00〜21:00",
+          "detail_lines": [
+            "👤本間愛"
+          ]
+        },
+        {
+          "date": "2027-02-25",
+          "weekday": "木",
+          "start": "19:30",
+          "end": "22:00",
+          "title": "Diamond Project",
+          "venue": null,
+          "speaker": "北木康之",
+          "fee": "500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "2/25(木)　19:30〜22:00",
+          "detail_lines": [
+            "👤 北木康之",
+            "💴 500円"
+          ]
+        }
+      ]
     },
     {
-     "date": "2026-12-27",
-     "weekday": "日",
-     "start": "21:00",
-     "end": "23:00",
-     "title": "CRESCENT月初",
-     "venue": "GAR HAUS",
-     "speaker": null,
-     "fee": "現地 1,000円 ／ Zoom 500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "12/27(日)　21:00〜23:00",
-     "detail_lines": [
-      "📍 GAR HAUS",
-      "💴 現地 1,000円 ／ Zoom 500円"
-     ]
+      "label": "2027年3月",
+      "year": 2027,
+      "month": 3,
+      "events": [
+        {
+          "date": "2027-03-02",
+          "weekday": "火",
+          "start": null,
+          "end": null,
+          "title": "大阪Heckel MTG",
+          "venue": "グランキューブ大阪5階メインホール",
+          "speaker": null,
+          "fee": "各 2,500円",
+          "notes": [
+            "🕒 1部 15:30〜17:30",
+            "🕒 2部 18:30〜20:30"
+          ],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "3/2(火)",
+          "detail_lines": [
+            "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
+            "📍 グランキューブ大阪5階メインホール",
+            "💴 各 2,500円"
+          ]
+        },
+        {
+          "date": "2027-03-29",
+          "weekday": "月",
+          "start": "19:30",
+          "end": "22:00",
+          "title": "Diamond Project",
+          "venue": null,
+          "speaker": null,
+          "fee": "500円",
+          "notes": [],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "3/29(月)　19:30〜22:00",
+          "detail_lines": [
+            "💴 500円"
+          ]
+        }
+      ]
     },
     {
-     "date": "2026-12-28",
-     "weekday": "月",
-     "start": "19:30",
-     "end": "22:00",
-     "title": "Diamond Project",
-     "venue": null,
-     "speaker": "佐藤豪祐",
-     "fee": "500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "12/28(月)　19:30〜22:00",
-     "detail_lines": [
-      "👤 佐藤豪祐",
-      "💴 500円"
-     ]
+      "label": "2027年4月",
+      "year": 2027,
+      "month": 4,
+      "events": [
+        {
+          "date": "2027-04-13",
+          "weekday": "火",
+          "start": null,
+          "end": null,
+          "title": "大阪Heckel MTG",
+          "venue": "グランキューブ大阪5階メインホール",
+          "speaker": null,
+          "fee": "各 2,500円",
+          "notes": [
+            "🕒 1部 15:30〜17:30",
+            "🕒 2部 18:30〜20:30"
+          ],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "4/13(火)",
+          "detail_lines": [
+            "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
+            "📍 グランキューブ大阪5階メインホール",
+            "💴 各 2,500円"
+          ]
+        }
+      ]
     },
     {
-     "date": "2026-12-30",
-     "weekday": "水",
-     "start": "20:00",
-     "end": "22:00",
-     "title": "LSC",
-     "venue": "MASMEDIA ROOM",
-     "speaker": "増田浩一",
-     "fee": null,
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "12/30(水)　20:00〜22:00",
-     "detail_lines": [
-      "👤 増田浩一",
-      "📍 MASMEDIA ROOM"
-     ]
+      "label": "2027年5月",
+      "year": 2027,
+      "month": 5,
+      "events": [
+        {
+          "date": "2027-05-11",
+          "weekday": "火",
+          "start": null,
+          "end": null,
+          "title": "大阪Heckel MTG",
+          "venue": "グランキューブ大阪5階メインホール",
+          "speaker": null,
+          "fee": "各 2,500円",
+          "notes": [
+            "🕒 1部 15:30〜17:30",
+            "🕒 2部 18:30〜20:30"
+          ],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "5/11(火)",
+          "detail_lines": [
+            "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
+            "📍 グランキューブ大阪5階メインホール",
+            "💴 各 2,500円"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "2027年6月",
+      "year": 2027,
+      "month": 6,
+      "events": [
+        {
+          "date": "2027-06-07",
+          "weekday": "月",
+          "start": null,
+          "end": null,
+          "title": "大阪Heckel MTG",
+          "venue": "グランキューブ大阪5階メインホール",
+          "speaker": null,
+          "fee": "各 2,500円",
+          "notes": [
+            "🕒 1部 15:30〜17:30",
+            "🕒 2部 18:30〜20:30"
+          ],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "6/7(月)",
+          "detail_lines": [
+            "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
+            "📍 グランキューブ大阪5階メインホール",
+            "💴 各 2,500円"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "2027年7月",
+      "year": 2027,
+      "month": 7,
+      "events": [
+        {
+          "date": "2027-07-22",
+          "weekday": "木",
+          "start": null,
+          "end": null,
+          "title": "大阪Heckel MTG",
+          "venue": "グランキューブ大阪5階メインホール",
+          "speaker": null,
+          "fee": "各 2,500円",
+          "notes": [
+            "🕒 1部 15:30〜17:30",
+            "🕒 2部 18:30〜20:30"
+          ],
+          "icon": "🗓️",
+          "color": "gray_bg",
+          "date_label": "7/22(木)",
+          "detail_lines": [
+            "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
+            "📍 グランキューブ大阪5階メインホール",
+            "💴 各 2,500円"
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "label": "2027年1月",
-   "year": 2027,
-   "month": 1,
-   "events": [
-    {
-     "date": "2027-01-03",
-     "weekday": "日",
-     "start": "12:30",
-     "end": "16:30",
-     "title": "MASMEDIA New year MTG",
-     "venue": "みやこめっせ3F",
-     "speaker": null,
-     "fee": "5,000円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "1/3(日)　12:30〜16:30",
-     "detail_lines": [
-      "📍 みやこめっせ3F",
-      "💴 5,000円"
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "weekday": "日",
-     "start": "19:30",
-     "end": "22:00",
-     "title": "MAKIKO MASUDA 50th Birthday Party",
-     "venue": "ハイアット リージェンシー 京都",
-     "speaker": null,
-     "fee": "10,000円（軽食付き）",
-     "notes": [
-      "👔 ドレスコード：カジュアル（ハイアットに相応しい服装で）"
-     ],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "1/3(日)　19:30〜22:00",
-     "detail_lines": [
-      "📍 ハイアット リージェンシー 京都",
-      "👔 ドレスコード：カジュアル（ハイアットに相応しい服装で）",
-      "💴 10,000円（軽食付き）"
-     ]
-    },
-    {
-     "date": "2027-01-08",
-     "weekday": "金",
-     "start": "19:30",
-     "end": "20:30",
-     "title": "OM 増田浩一",
-     "venue": "アムウェイプラザ大阪",
-     "speaker": "増田浩一",
-     "fee": "500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "1/8(金)　19:30〜20:30",
-     "detail_lines": [
-      "👤 増田浩一",
-      "📍 アムウェイプラザ大阪",
-      "💴 500円"
-     ]
-    },
-    {
-     "date": "2027-01-12",
-     "weekday": "火",
-     "start": "19:30",
-     "end": "20:30",
-     "title": "LSC 増田浩一",
-     "venue": "アムウェイプラザ大阪",
-     "speaker": "増田浩一",
-     "fee": "500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "1/12(火)　19:30〜20:30",
-     "detail_lines": [
-      "👤 増田浩一",
-      "📍 アムウェイプラザ大阪",
-      "💴 500円"
-     ]
-    },
-    {
-     "date": "2027-01-14",
-     "weekday": "木",
-     "start": null,
-     "end": null,
-     "title": "大阪Heckel MTG",
-     "venue": "グランキューブ大阪5階メインホール",
-     "speaker": null,
-     "fee": "各 2,500円",
-     "notes": [
-      "🕒 1部 15:30〜17:30",
-      "🕒 2部 18:30〜20:30"
-     ],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "1/14(木)",
-     "detail_lines": [
-      "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
-      "📍 グランキューブ大阪5階メインホール",
-      "💴 各 2,500円"
-     ]
-    },
-    {
-     "date": "2027-01-15",
-     "weekday": "金",
-     "start": "20:00",
-     "end": "21:00",
-     "title": "CRESCENTプロダクツ",
-     "venue": "GAR HAUS",
-     "speaker": "宅間広記",
-     "fee": "現地 1,000円 ／ Zoom 500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "1/15(金)　20:00〜21:00",
-     "detail_lines": [
-      "👤 宅間広記",
-      "📍 GAR HAUS",
-      "💴 現地 1,000円 ／ Zoom 500円"
-     ]
-    },
-    {
-     "date": "2027-01-21",
-     "weekday": "木",
-     "start": "20:00",
-     "end": "22:00",
-     "title": "名古屋LSC",
-     "venue": "アムウェイプラザ名古屋",
-     "speaker": null,
-     "fee": "現地 1,000円 ／ Zoom 500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "1/21(木)　20:00〜22:00",
-     "detail_lines": [
-      "📍 アムウェイプラザ名古屋",
-      "💴 現地 1,000円 ／ Zoom 500円"
-     ]
-    },
-    {
-     "date": "2027-01-28",
-     "weekday": "木",
-     "start": "19:30",
-     "end": "22:00",
-     "title": "Diamond Project",
-     "venue": null,
-     "speaker": "岡田豊",
-     "fee": "500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "1/28(木)　19:30〜22:00",
-     "detail_lines": [
-      "👤 岡田豊",
-      "💴 500円"
-     ]
-    },
-    {
-     "date": "2027-01-31",
-     "weekday": "日",
-     "start": "20:00",
-     "end": "22:00",
-     "title": "CRESCENT月初",
-     "venue": "GAR HAUS",
-     "speaker": null,
-     "fee": "現地 1,000円 ／ Zoom 500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "1/31(日)　20:00〜22:00",
-     "detail_lines": [
-      "📍 GAR HAUS",
-      "💴 現地 1,000円 ／ Zoom 500円"
-     ]
-    }
-   ]
-  },
-  {
-   "label": "2027年2月",
-   "year": 2027,
-   "month": 2,
-   "events": [
-    {
-     "date": "2027-02-08",
-     "weekday": "月",
-     "start": null,
-     "end": null,
-     "title": "大阪Heckel MTG",
-     "venue": "グランキューブ大阪5階メインホール",
-     "speaker": null,
-     "fee": "各 2,500円",
-     "notes": [
-      "🕒 1部 15:30〜17:30",
-      "🕒 2部 18:30〜20:30"
-     ],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "2/8(月)",
-     "detail_lines": [
-      "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
-      "📍 グランキューブ大阪5階メインホール",
-      "💴 各 2,500円"
-     ]
-    },
-    {
-     "date": "2027-02-10",
-     "weekday": "水",
-     "start": "20:00",
-     "end": "22:00",
-     "title": "OMアムプラ",
-     "venue": "アムウェイプラザ大阪",
-     "speaker": null,
-     "fee": "現地 1,000円 ／ Zoom 500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "2/10(水)　20:00〜22:00",
-     "detail_lines": [
-      "📍 アムウェイプラザ大阪",
-      "💴 現地 1,000円 ／ Zoom 500円"
-     ]
-    },
-    {
-     "date": "2027-02-21",
-     "weekday": "日",
-     "start": "19:00",
-     "end": "21:00",
-     "title": "夜のマスメディアMTG",
-     "venue": null,
-     "speaker": "本間愛",
-     "fee": null,
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "2/21(日)　19:00〜21:00",
-     "detail_lines": [
-      "👤本間愛"
-     ]
-    },
-    {
-     "date": "2027-02-25",
-     "weekday": "木",
-     "start": "19:30",
-     "end": "22:00",
-     "title": "Diamond Project",
-     "venue": null,
-     "speaker": "北木康之",
-     "fee": "500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "2/25(木)　19:30〜22:00",
-     "detail_lines": [
-      "👤 北木康之",
-      "💴 500円"
-     ]
-    }
-   ]
-  },
-  {
-   "label": "2027年3月",
-   "year": 2027,
-   "month": 3,
-   "events": [
-    {
-     "date": "2027-03-02",
-     "weekday": "火",
-     "start": null,
-     "end": null,
-     "title": "大阪Heckel MTG",
-     "venue": "グランキューブ大阪5階メインホール",
-     "speaker": null,
-     "fee": "各 2,500円",
-     "notes": [
-      "🕒 1部 15:30〜17:30",
-      "🕒 2部 18:30〜20:30"
-     ],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "3/2(火)",
-     "detail_lines": [
-      "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
-      "📍 グランキューブ大阪5階メインホール",
-      "💴 各 2,500円"
-     ]
-    },
-    {
-     "date": "2027-03-29",
-     "weekday": "月",
-     "start": "19:30",
-     "end": "22:00",
-     "title": "Diamond Project",
-     "venue": null,
-     "speaker": null,
-     "fee": "500円",
-     "notes": [],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "3/29(月)　19:30〜22:00",
-     "detail_lines": [
-      "💴 500円"
-     ]
-    }
-   ]
-  },
-  {
-   "label": "2027年4月",
-   "year": 2027,
-   "month": 4,
-   "events": [
-    {
-     "date": "2027-04-13",
-     "weekday": "火",
-     "start": null,
-     "end": null,
-     "title": "大阪Heckel MTG",
-     "venue": "グランキューブ大阪5階メインホール",
-     "speaker": null,
-     "fee": "各 2,500円",
-     "notes": [
-      "🕒 1部 15:30〜17:30",
-      "🕒 2部 18:30〜20:30"
-     ],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "4/13(火)",
-     "detail_lines": [
-      "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
-      "📍 グランキューブ大阪5階メインホール",
-      "💴 各 2,500円"
-     ]
-    }
-   ]
-  },
-  {
-   "label": "2027年5月",
-   "year": 2027,
-   "month": 5,
-   "events": [
-    {
-     "date": "2027-05-11",
-     "weekday": "火",
-     "start": null,
-     "end": null,
-     "title": "大阪Heckel MTG",
-     "venue": "グランキューブ大阪5階メインホール",
-     "speaker": null,
-     "fee": "各 2,500円",
-     "notes": [
-      "🕒 1部 15:30〜17:30",
-      "🕒 2部 18:30〜20:30"
-     ],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "5/11(火)",
-     "detail_lines": [
-      "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
-      "📍 グランキューブ大阪5階メインホール",
-      "💴 各 2,500円"
-     ]
-    }
-   ]
-  },
-  {
-   "label": "2027年6月",
-   "year": 2027,
-   "month": 6,
-   "events": [
-    {
-     "date": "2027-06-07",
-     "weekday": "月",
-     "start": null,
-     "end": null,
-     "title": "大阪Heckel MTG",
-     "venue": "グランキューブ大阪5階メインホール",
-     "speaker": null,
-     "fee": "各 2,500円",
-     "notes": [
-      "🕒 1部 15:30〜17:30",
-      "🕒 2部 18:30〜20:30"
-     ],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "6/7(月)",
-     "detail_lines": [
-      "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
-      "📍 グランキューブ大阪5階メインホール",
-      "💴 各 2,500円"
-     ]
-    }
-   ]
-  },
-  {
-   "label": "2027年7月",
-   "year": 2027,
-   "month": 7,
-   "events": [
-    {
-     "date": "2027-07-22",
-     "weekday": "木",
-     "start": null,
-     "end": null,
-     "title": "大阪Heckel MTG",
-     "venue": "グランキューブ大阪5階メインホール",
-     "speaker": null,
-     "fee": "各 2,500円",
-     "notes": [
-      "🕒 1部 15:30〜17:30",
-      "🕒 2部 18:30〜20:30"
-     ],
-     "icon": "🗓️",
-     "color": "gray_bg",
-     "date_label": "7/22(木)",
-     "detail_lines": [
-      "🕒 1部 15:30〜17:30<br />🕒 2部 18:30〜20:30",
-      "📍 グランキューブ大阪5階メインホール",
-      "💴 各 2,500円"
-     ]
-    }
-   ]
+  ],
+  "copy": {
+    "title": "💬 LINE用にコピー",
+    "note": "Plain Textの隣にある「コードをコピー」を押すと、MTGスケジュールを全期間まとめてコピーできます。",
+    "text": "📅 MTGスケジュール\n\n🏠 MASMEDIA ROOM\n　 月額 1,000円\n\n▼ 12月\n━━━━━━━━━━━━\n12/23(水) 20:00〜21:00\nマスメディア アチーブメントパーティー2026 ダイジェスト映像\n📍 MASMEDIA ROOM\n━━━━━━━━━━━━\n12/24(木) 19:30〜20:30\nLSC 増田浩一\n📍 アムウェイプラザ大阪\n💴 500円\n━━━━━━━━━━━━\n12/26(土) 19:30〜21:00\n合同ホームMTG\n📍 アムウェイプラザ大阪\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n12/27(日) 21:00〜23:00\nCRESCENT月初\n📍 GAR HAUS\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n12/28(月) 19:30〜22:00\nDiamond Project\n👤 佐藤豪祐\n💴 500円\n━━━━━━━━━━━━\n12/30(水) 20:00〜22:00\nLSC\n👤 増田浩一\n📍 MASMEDIA ROOM\n━━━━━━━━━━━━\n\n▼ 2027年1月\n━━━━━━━━━━━━\n1/3(日) 12:30〜16:30\nMASMEDIA New year MTG\n📍 みやこめっせ3F\n💴 5,000円\n━━━━━━━━━━━━\n1/3(日) 19:30〜22:00\nMAKIKO MASUDA 50th Birthday Party\n📍 ハイアット リージェンシー 京都\n👔 ドレスコード：カジュアル（ハイアットに相応しい服装で）\n💴 10,000円\n━━━━━━━━━━━━\n1/8(金) 19:30〜20:30\nOM 増田浩一\n📍 アムウェイプラザ大阪\n💴 500円\n━━━━━━━━━━━━\n1/12(火) 19:30〜20:30\nLSC 増田浩一\n📍 アムウェイプラザ大阪\n💴 500円\n━━━━━━━━━━━━\n1/14(木)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n1/15(金) 20:00〜21:00\nCRESCENTプロダクツ\n👤 宅間広記\n📍 GAR HAUS\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n1/21(木) 20:00〜22:00\n名古屋LSC\n📍 アムウェイプラザ名古屋\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n1/28(木) 19:30〜22:00\nDiamond Project\n👤 岡田豊\n💴 500円\n━━━━━━━━━━━━\n1/31(日) 20:00〜22:00\nCRESCENT月初\n📍 GAR HAUS\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n\n▼ 2027年2月\n━━━━━━━━━━━━\n2/8(月)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n2/10(水) 20:00〜22:00\nOMアムプラ\n📍 アムウェイプラザ大阪\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n2/21(日) 19:00〜21:00\n夜のマスメディアMTG\n━━━━━━━━━━━━\n2/25(木) 19:30〜22:00\nDiamond Project\n👤 北木康之\n💴 500円\n━━━━━━━━━━━━\n\n▼ 2027年3月\n━━━━━━━━━━━━\n3/2(火)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n3/29(月) 19:30〜22:00\nDiamond Project\n💴 500円\n━━━━━━━━━━━━\n\n▼ 2027年4月\n━━━━━━━━━━━━\n4/13(火)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n\n▼ 2027年5月\n━━━━━━━━━━━━\n5/11(火)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n\n▼ 2027年6月\n━━━━━━━━━━━━\n6/7(月)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n\n▼ 2027年7月\n━━━━━━━━━━━━\n7/22(木)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n"
   }
- ],
- "copy": {
-  "title": "💬 LINE用にコピー",
-  "note": "Plain Textの隣にある「コードをコピー」を押すと、MTGスケジュールを全期間まとめてコピーできます。",
-  "text": "📅 MTGスケジュール\n\n🏠 MASMEDIA ROOM\n　 月額 1,000円\n\n▼ 12月\n━━━━━━━━━━━━\n12/23(水) 20:00〜22:00\nマスメディア アチーブメントパーティー2026 ダイジェスト映像\n📍 MASMEDIA ROOM\n━━━━━━━━━━━━\n12/24(木) 19:30〜20:30\nLSC 増田浩一\n📍 アムウェイプラザ大阪\n💴 500円\n━━━━━━━━━━━━\n12/26(土) 19:30〜21:00\n合同ホームMTG\n📍 アムウェイプラザ大阪\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n12/27(日) 21:00〜23:00\nCRESCENT月初\n📍 GAR HAUS\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n12/28(月) 19:30〜22:00\nDiamond Project\n👤 佐藤豪祐\n💴 500円\n━━━━━━━━━━━━\n12/30(水) 20:00〜22:00\nLSC\n👤 増田浩一\n📍 MASMEDIA ROOM\n━━━━━━━━━━━━\n\n▼ 2027年1月\n━━━━━━━━━━━━\n1/3(日) 12:30〜16:30\nMASMEDIA New year MTG\n📍 みやこめっせ3F\n💴 5,000円\n━━━━━━━━━━━━\n1/3(日) 19:30〜22:00\nMAKIKO MASUDA 50th Birthday Party\n📍 ハイアット リージェンシー 京都\n👔 ドレスコード：カジュアル（ハイアットに相応しい服装で）\n💴 10,000円\n━━━━━━━━━━━━\n1/8(金) 19:30〜20:30\nOM 増田浩一\n📍 アムウェイプラザ大阪\n💴 500円\n━━━━━━━━━━━━\n1/12(火) 19:30〜20:30\nLSC 増田浩一\n📍 アムウェイプラザ大阪\n💴 500円\n━━━━━━━━━━━━\n1/14(木)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n1/15(金) 20:00〜21:00\nCRESCENTプロダクツ\n👤 宅間広記\n📍 GAR HAUS\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n1/21(木) 20:00〜22:00\n名古屋LSC\n📍 アムウェイプラザ名古屋\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n1/28(木) 19:30〜22:00\nDiamond Project\n👤 岡田豊\n💴 500円\n━━━━━━━━━━━━\n1/31(日) 20:00〜22:00\nCRESCENT月初\n📍 GAR HAUS\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n\n▼ 2027年2月\n━━━━━━━━━━━━\n2/8(月)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n2/10(水) 20:00〜22:00\nOMアムプラ\n📍 アムウェイプラザ大阪\n💴 現地 1,000円 / Zoom 500円\n━━━━━━━━━━━━\n2/21(日) 19:00〜21:00\n夜のマスメディアMTG\n━━━━━━━━━━━━\n2/25(木) 19:30〜22:00\nDiamond Project\n👤 北木康之\n💴 500円\n━━━━━━━━━━━━\n\n▼ 2027年3月\n━━━━━━━━━━━━\n3/2(火)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n3/29(月) 19:30〜22:00\nDiamond Project\n💴 500円\n━━━━━━━━━━━━\n\n▼ 2027年4月\n━━━━━━━━━━━━\n4/13(火)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n\n▼ 2027年5月\n━━━━━━━━━━━━\n5/11(火)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n\n▼ 2027年6月\n━━━━━━━━━━━━\n6/7(月)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n\n▼ 2027年7月\n━━━━━━━━━━━━\n7/22(木)\n大阪Heckel MTG\n🕒 1部 15:30〜17:30\n🕒 2部 18:30〜20:30\n📍 グランキューブ大阪5階メインホール\n💴 各 2,500円\n━━━━━━━━━━━━\n"
- }
 }
