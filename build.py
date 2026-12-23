@@ -55,7 +55,7 @@ BOOKMARK_LABELS = [
     ("script.google.com", "Portal"),
     ("masmedia.co.jp", "MASMEDIA ROOM"),
     ("heckel.ne.jp", "HECKEL DREAMY LINE"),
-    ("amwaylive.com", "アムウェイ提携クレジットカード一覧"),
+    ("amwaylive.com", "ABO向けクレジットカード比較"),
     ("qcrecipe.blog.jp", "QCレシピ"),
     ("youtube.com/playlist", "レシピ（YouTube）"),
     ("notebooklm.google.com/notebook/24db88ba", "Products MASTER（NotebookLM）"),
