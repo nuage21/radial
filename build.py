@@ -451,7 +451,7 @@ body.page-index .bm-url{font-size:13px;color:#9b9b9b;margin-top:2px}
 body.page-index ul.plain-list{list-style:disc;padding-left:26px;margin:6px 0}
 body.page-index ul.plain-list>li{margin:3px 0;color:#d4d4d4;font-size:16px;font-weight:400}
 body.page-index .mention{display:inline;background:transparent;border:none;border-bottom:none;border-radius:0;padding:0;margin:0;color:#d4d4d4;font-weight:400}
-body.page-index .mention:hover{background:transparent}
+body.page-index .mention:hover{background:#2c2c2c;border-radius:6px}
 body.page-index .line-btn{margin:12px 0;border-radius:10px}
 .columns{display:flex;gap:24px;margin:10px 0}.column{min-width:0}
 .page-fig{margin:10px 0}.page-fig figcaption{font-size:13px;color:#9b9b9b;margin-top:4px}
