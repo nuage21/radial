@@ -70,7 +70,7 @@ BOOKMARK_LABELS = [
     ("drive.google.com/drive/folders", "Google Drive フォルダ"),
     ("docs.google.com/presentation", "マーケティングプランの細かい話（Googleスライド）"),
     ("drive.google.com/file", "Google Drive ファイル"),
-    ("claude.ai/artifact", "タイマー"),
+    ("sports-timer.nuage21.workers.dev", "タイマー"),
     ("boozeuporder.netlify.app", "BOOZE UP BAR 注文ページ"),
     ("nuage21.github.io/team-quiz", "みんなでチームクイズ"),
     ("nuage21.github.io/karaoke", "カラオケ動画の作り方"),
